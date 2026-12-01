@@ -1,0 +1,1603 @@
+company_name,job_title,min_experience,avg_salary,min_salary,max_salary,num_of_salaries
+TCS,Data Scientist,2,7.8,4.5,16.0,841
+Accenture,Data Scientist,2,12.8,5.8,23.0,501
+IBM,Data Scientist,2,13.4,5.3,25.0,394
+Cognizant,Data Scientist,2,9.8,5.0,18.0,318
+Capgemini,Data Scientist,2,8.6,4.8,14.6,300
+Infosys,Data Scientist,2,9.3,4.5,24.0,228
+Wipro,Data Scientist,2,9.7,4.5,18.2,225
+Tech Mahindra,Data Scientist,2,7.6,4.1,15.4,218
+Fractal Analytics,Data Scientist,2,15.9,10.0,23.0,166
+Deloitte,Data Scientist,2,14.2,7.0,25.0,163
+Ericsson,Data Scientist,3,14.6,6.0,26.9,152
+HCL Technologies,Data Scientist,2,9.8,4.5,20.3,152
+Amazon,Data Scientist,2,28.1,9.5,50.0,140
+UnitedHealth,Data Scientist,2,14.8,8.3,21.5,120
+Mu Sigma,Data Scientist,1,7.4,5.0,12.0,116
+Ab Inbev,Data Scientist,2,20.6,15.0,26.2,116
+L&T Infotech,Data Scientist,2,11.6,6.5,20.9,102
+Tiger Analytics,Data Scientist,2,14.8,9.0,20.0,102
+Optum,Data Scientist,2,16.6,11.0,22.5,101
+Ernst & Young,Data Scientist,2,12.4,6.7,20.0,96
+Mindtree,Data Scientist,2,10.6,4.8,18.7,94
+Walmart,Data Scientist,2,28.3,17.8,41.0,85
+DXC Technology,Data Scientist,2,10.0,4.4,15.5,83
+Microsoft Corporation,Data Scientist,1,32.1,13.0,60.0,81
+Genpact,Data Scientist,2,12.2,5.5,20.0,74
+Hewlett-Packard Enterprise,Data Scientist,2,16.6,7.1,26.5,70
+Ford Motor,Data Scientist,2,14.4,10.0,20.0,64
+Reliance jio,Data Scientist,1,15.6,5.6,30.0,61
+Verizon,Data Scientist,3,14.2,9.9,21.8,58
+IQVIA,Data Scientist,2,11.4,6.9,22.0,58
+Shell,Data Scientist,3,20.9,13.5,27.0,57
+PayPal,Data Scientist,3,27.7,15.0,45.0,57
+JP Morgan Chase,Data Scientist,2,20.5,12.0,31.0,56
+EXL Service,Data Scientist,1,14.0,7.6,21.0,55
+American Express,Data Scientist,2,17.7,10.8,26.0,48
+Vodafone Idea,Data Scientist,2,13.4,6.0,20.0,45
+HDFC Bank,Data Scientist,0,15.3,9.0,22.2,44
+Great Learning,Data Scientist,0,9.3,7.0,13.8,44
+Reliance Industries,Data Scientist,1,10.4,6.0,21.0,42
+ZS,Data Scientist,1,16.9,10.0,25.0,42
+Oracle,Data Scientist,2,16.3,6.5,39.0,42
+Novartis Healthcare,Data Scientist,2,21.9,9.0,36.0,41
+TheMathCompany,Data Scientist,2,10.5,6.0,16.0,41
+PwC,Data Scientist,2,12.6,7.5,20.0,41
+SAP,Data Scientist,2,17.4,11.0,26.0,40
+Legato Health Technologies,Data Scientist,1,14.3,9.0,21.0,39
+Impact Analytics,Data Scientist,0,9.0,7.0,13.0,38
+Innominds Software,Data Scientist,1,10.7,6.5,15.2,37
+Flipkart,Data Scientist,0,23.2,14.7,42.0,37
+Innodatatics,Data Scientist,0,4.5,2.0,7.0,37
+KPMG,Data Scientist,2,14.1,9.0,20.0,36
+NTT DATA,Data Scientist,2,7.7,5.0,17.2,36
+HSBC,Data Scientist,2,14.1,8.5,23.9,36
+Societe Generale,Data Scientist,1,18.2,7.4,26.0,35
+Mphasis,Data Scientist,2,8.9,5.2,15.0,35
+Mercedes-Benz Research & Development India,Data Scientist,2,14.1,8.2,21.0,34
+BEPEC Solutions,Data Scientist,1,4.9,3.0,7.0,34
+Brillio,Data Scientist,1,16.0,9.0,24.0,33
+ABC,Data Scientist,2,19.2,6.5,35.0,32
+WNS,Data Scientist,1,11.4,7.2,17.0,32
+Hexaware Technologies,Data Scientist,0,9.7,4.5,19.0,32
+International School of Engineering,Data Scientist,1,10.5,5.4,16.3,31
+Wells Fargo India,Data Scientist,2,15.4,5.5,31.2,31
+Kyndryl,Data Scientist,3,14.1,6.0,30.0,31
+eClerx,Data Scientist,2,9.3,6.0,16.7,30
+DBS Bank,Data Scientist,2,14.3,9.0,23.7,30
+Cyient,Data Scientist,2,10.4,5.0,18.5,30
+Nagarro,Data Scientist,1,12.1,7.0,18.0,29
+Freelancer.com,Data Scientist,1,7.1,3.0,15.0,29
+Cisco Systems,Data Scientist,2,19.0,12.0,32.5,28
+Bajaj Finserv,Data Scientist,1,11.9,7.5,19.4,28
+Dell,Data Scientist,1,17.0,8.0,27.0,27
+Dunnhumby,Data Scientist,1,12.9,8.5,18.0,26
+Honeywell Technology Solutions,Data Scientist,2,15.1,8.5,23.4,26
+Bristlecone,Data Scientist,1,9.0,6.6,11.5,26
+Sigmoid Analytics,Data Scientist,0,14.9,11.0,20.0,26
+Applied Materials,Data Scientist,2,14.2,7.0,22.0,26
+Citicorp,Data Scientist,2,19.2,14.0,23.5,26
+Siemens,Data Scientist,2,13.5,7.8,24.0,26
+MasterCard,Data Scientist,2,19.6,12.1,25.3,26
+Bosch Global Software Technologies,Data Scientist,2,11.9,7.0,16.6,25
+Wolters Kluwer,Data Scientist,0,12.5,9.9,17.6,25
+Birlasoft,Data Scientist,2,8.0,4.0,12.7,25
+Atos,Data Scientist,2,13.0,5.0,28.0,25
+Info Edge,Data Scientist,0,16.9,12.0,24.0,25
+VMware Software,Data Scientist,4,23.6,11.5,32.1,25
+Course5,Data Scientist,1,8.1,4.0,12.7,25
+Bridgei2i Analytics Solutions,Data Scientist,2,9.4,6.0,14.4,24
+Larsen & Toubro Limited,Data Scientist,1,9.4,4.5,23.0,24
+iNeuron.ai,Data Scientist,0,5.1,3.0,8.0,24
+Tredence,Data Scientist,2,14.4,8.0,19.0,23
+Enquero,Data Scientist,0,11.5,5.0,16.2,23
+R Systems International,Data Scientist,2,16.2,7.5,24.4,23
+UST,Data Scientist,3,9.8,6.5,15.0,23
+Cgi Group,Data Scientist,2,8.2,4.2,14.0,23
+Bank of America,Data Scientist,2,22.8,13.2,30.3,23
+Axis Bank,Data Scientist,1,11.7,7.9,18.0,23
+Ganit Business Solutions,Data Scientist,3,12.6,8.5,16.0,23
+Virtusa Consulting Services,Data Scientist,1,9.7,4.8,15.6,22
+ITC Infotech India,Data Scientist,2,10.9,4.1,20.5,22
+Gramener,Data Scientist,1,9.8,7.5,14.0,22
+Subex,Data Scientist,1,10.8,8.2,13.7,22
+Xoriant,Data Scientist,2,10.4,5.3,17.6,22
+Caterpillar Inc,Data Scientist,2,12.8,7.7,18.0,21
+ICICI Bank,Data Scientist,0,11.9,5.0,20.0,21
+Freelance Consultants,Data Scientist,1,10.2,3.2,24.0,21
+Sutherland Global Services,Data Scientist,1,8.5,5.1,12.3,21
+Prodapt Solutions,Data Scientist,1,6.9,3.3,16.0,21
+Rubixe,Data Scientist,0,4.7,2.4,9.0,21
+NDS InfoServ,Data Scientist,0,9.1,5.0,12.0,20
+Zensar Technologies,Data Scientist,1,8.2,4.2,15.5,20
+Fidelity National Information Services,Data Scientist,3,10.9,7.3,18.6,20
+KPIT Technologies,Data Scientist,1,7.7,4.5,15.0,20
+Citibank,Data Scientist,2,17.3,10.0,24.2,20
+ValueLabs,Data Scientist,2,14.6,7.0,22.5,20
+ABB Group,Data Scientist,2,13.0,8.3,19.0,20
+L&T Financial Services,Data Scientist,1,9.3,8.2,12.5,20
+Value c Consulting India,Data Scientist,2,5.2,4.2,6.0,20
+Lumiq.ai,Data Scientist,0,8.3,6.0,13.0,20
+Flip Robo Technologies,Data Scientist,1,4.7,3.0,7.9,20
+Philips,Data Scientist,3,17.9,11.2,30.0,19
+Nokia,Data Scientist,2,13.0,6.2,24.0,19
+Confidential,Data Scientist,1,8.5,4.1,18.5,19
+Tata Technologies,Data Scientist,0,6.6,4.8,9.2,19
+Nielsen,Data Scientist,1,7.0,6.0,10.0,19
+Kantar,Data Scientist,3,11.5,6.4,18.0,19
+Persistent Systems,Data Scientist,2,10.5,5.8,17.0,19
+Exl India,Data Scientist,1,14.0,10.0,18.0,19
+Blue Yonder,Data Scientist,3,20.6,15.1,26.0,19
+Brane Enterprises,Data Scientist,1,14.0,8.0,22.5,19
+Micron Technology,Data Scientist,0,16.4,11.4,25.0,19
+Indegene,Data Scientist,0,9.6,8.0,14.5,18
+CARS24.com,Data Scientist,1,20.3,14.5,24.0,18
+GlobalLogic,Data Scientist,2,14.6,4.0,26.0,18
+Maersk,Data Scientist,4,20.9,14.0,31.0,18
+Barclays,Data Scientist,2,18.2,13.6,25.0,18
+Indium Software,Data Scientist,1,7.9,5.0,12.0,18
+Celebal Technologies,Data Scientist,0,8.6,5.7,13.0,18
+Affine Analytics,Data Scientist,1,9.7,6.3,18.0,18
+Fidelity Investment,Data Scientist,3,23.4,13.8,36.0,18
+Jio Platforms,Data Scientist,2,13.9,7.0,23.0,18
+Happiest Minds Technologies,Data Scientist,1,8.7,5.2,14.0,17
+Adobe,Data Scientist,3,29.4,20.0,44.0,17
+CitiusTech,Data Scientist,2,10.4,5.8,17.5,17
+Scienaptic Systems,Data Scientist,0,14.6,8.0,19.0,17
+Boeing,Data Scientist,1,19.4,13.5,35.0,17
+Citigroup,Data Scientist,1,18.4,13.5,27.5,17
+Marlabs,Data Scientist,0,9.3,5.5,20.6,16
+TransOrg Analytics,Data Scientist,1,9.4,7.0,13.5,16
+T-Systems,Data Scientist,3,14.1,7.8,24.0,16
+Sopra Steria,Data Scientist,3,12.1,8.0,19.7,16
+Apexon,Data Scientist,2,7.5,4.9,10.8,16
+Embibe,Data Scientist,0,16.6,12.0,21.0,16
+Quest Global,Data Scientist,2,6.7,4.8,8.5,16
+Harman Connected Services,Data Scientist,3,13.6,7.0,26.5,16
+Exxon Mobil,Data Scientist,2,23.2,14.0,30.1,16
+Ugam Solution,Data Scientist,0,9.8,5.0,15.0,16
+L&T Technology Services,Data Scientist,1,8.7,4.3,18.0,16
+Credit Suisse,Data Scientist,2,17.4,11.0,26.0,16
+Iris Software,Data Scientist,5,18.5,11.5,25.8,16
+Delhivery,Data Scientist,1,15.6,10.0,20.8,16
+Abzooba India Infotech,Data Scientist,1,15.0,8.5,20.1,16
+Sonata Software,Data Scientist,1,8.1,4.8,12.0,15
+Incedo,Data Scientist,1,12.2,7.0,20.0,15
+Go-Jek,Data Scientist,3,30.5,16.5,44.0,15
+GE,Data Scientist,2,14.3,8.4,24.0,15
+Fiserv,Data Scientist,3,12.1,8.0,17.0,15
+UBS,Data Scientist,2,15.2,10.2,22.0,15
+Quantiphi Analytics Solutions,Data Scientist,0,9.8,7.0,16.0,15
+Amdocs,Data Scientist,2,8.5,6.0,12.0,15
+Apple,Data Scientist,2,33.6,8.2,74.5,15
+Oyo Rooms,Data Scientist,0,14.7,10.0,20.5,14
+iOPEX Technologies,Data Scientist,1,7.9,3.5,12.0,14
+Yash Technologies,Data Scientist,2,11.2,7.5,16.0,14
+Franklin Templeton Investments,Data Scientist,3,27.7,15.0,45.0,14
+N+A,Data Scientist,0,8.6,2.4,15.0,14
+ICICI Lombard General Insurance Company,Data Scientist,0,12.1,7.4,15.4,14
+Reserve Bank Information Technology,Data Scientist,2,15.9,8.0,23.5,14
+o9 Solutions,Data Scientist,1,13.8,11.0,17.5,14
+HTC Global Services,Data Scientist,1,6.4,3.6,10.0,13
+Accolite Digital,Data Scientist,0,14.5,6.0,19.5,13
+Wipro Digital,Data Scientist,1,11.1,7.0,17.5,13
+CSS Corp,Data Scientist,0,10.2,7.0,14.5,13
+Morgan Stanley,Data Scientist,2,18.1,10.5,23.6,13
+Zee Entertainment Enterprises,Data Scientist,1,16.7,13.2,23.0,13
+Ola Cabs,Data Scientist,1,21.9,13.0,30.0,13
+NatWest Markets,Data Scientist,1,16.0,11.0,26.0,13
+Myntra,Data Scientist,2,16.9,8.3,33.0,13
+TCS,Business Analyst,2,6.9,3.0,12.0,4200
+Accenture,Business Analyst,1,7.0,2.7,14.7,1900
+Genpact,Business Analyst,1,6.4,4.5,9.0,1700
+Wipro,Business Analyst,2,8.6,4.2,15.5,1200
+Cognizant,Business Analyst,1,8.6,4.5,14.0,1100
+Deloitte,Business Analyst,1,7.8,5.0,12.0,991
+HCL Technologies,Business Analyst,1,6.6,2.3,14.2,714
+Evalueserve,Business Analyst,1,6.5,4.7,8.5,693
+Infosys,Business Analyst,1,8.9,4.4,16.5,692
+IBM,Business Analyst,2,8.3,4.0,16.0,662
+DXC Technology,Business Analyst,2,7.7,4.1,13.0,580
+Tech Mahindra,Business Analyst,2,7.6,3.8,15.0,575
+American Express,Business Analyst,1,8.3,3.0,19.0,539
+Capgemini,Business Analyst,2,9.1,4.3,15.0,531
+Societe Generale,Business Analyst,3,13.5,7.6,21.0,514
+EXL Service,Business Analyst,0,6.2,4.5,8.5,476
+Amazon,Business Analyst,2,11.3,4.8,20.0,445
+HSBC,Business Analyst,2,12.1,5.0,21.0,382
+ICICI Bank,Business Analyst,1,6.7,4.0,12.6,326
+JP Morgan Chase,Business Analyst,2,12.4,5.7,21.7,323
+Zomato,Business Analyst,1,10.7,8.3,12.0,274
+L&T Infotech,Business Analyst,2,9.7,4.5,16.6,271
+Shell,Business Analyst,4,19.5,12.0,30.0,258
+Barclays,Business Analyst,2,12.3,5.5,19.4,255
+Cgi Group,Business Analyst,2,6.9,4.7,11.0,252
+Oracle,Business Analyst,1,5.5,3.4,10.0,243
+Amdocs,Business Analyst,4,12.1,6.8,20.0,236
+Conduent,Business Analyst,2,6.1,4.0,9.4,225
+Fidelity National Information Services,Business Analyst,3,10.8,5.8,18.0,214
+HDFC Bank,Business Analyst,2,7.9,4.1,12.0,208
+Novo Nordisk,Business Analyst,4,11.5,8.0,15.2,207
+Axis Bank,Business Analyst,1,9.7,4.2,15.0,199
+Ernst & Young,Business Analyst,1,8.8,4.0,20.0,198
+Credit Suisse,Business Analyst,2,15.2,10.0,23.0,179
+Hewlett-Packard Enterprise,Business Analyst,2,6.7,3.6,11.5,175
+CG Foods,Business Analyst,0,4.8,2.0,10.0,175
+Quantiphi Analytics Solutions,Business Analyst,0,8.9,6.5,13.0,167
+NetCracker,Business Analyst,5,18.7,12.0,28.0,159
+Oyo Rooms,Business Analyst,0,10.2,6.0,14.0,153
+VMware Software,Business Analyst,3,9.8,6.0,15.0,153
+Mphasis,Business Analyst,1,10.0,3.5,19.0,151
+Exl India,Business Analyst,0,6.3,4.5,8.6,147
+Mindtree,Business Analyst,2,9.5,5.5,15.0,144
+Newgen Software Technologies,Business Analyst,2,9.3,7.0,11.5,138
+NTT DATA,Business Analyst,2,7.3,4.5,14.0,133
+Hexaware Technologies,Business Analyst,2,10.0,4.2,16.8,131
+Temenos,Business Analyst,2,8.8,5.6,12.2,128
+Wells Fargo India,Business Analyst,3,12.0,6.2,20.8,128
+Barclays Shared Services,Business Analyst,1,8.3,3.8,14.2,127
+Bridgei2i Analytics Solutions,Business Analyst,0,6.0,5.0,8.0,124
+Tata Technologies,Business Analyst,3,6.4,4.3,8.9,119
+Standard Chartered Bank,Business Analyst,2,12.0,6.0,20.0,117
+Mu Sigma,Business Analyst,1,6.9,5.5,9.0,116
+Virtusa Consulting Services,Business Analyst,2,10.6,5.0,18.5,111
+Allianz Technology,Business Analyst,3,8.2,5.1,12.0,110
+Kotak Mahindra Bank,Business Analyst,1,7.5,3.0,15.5,106
+Citicorp,Business Analyst,2,15.6,7.8,21.3,106
+BNP Paribas,Business Analyst,3,10.7,6.7,16.3,105
+UST,Business Analyst,3,11.1,5.5,17.5,103
+Flipkart,Business Analyst,1,12.3,4.7,18.9,103
+Barclays Global Service Centre,Business Analyst,1,11.7,4.5,21.6,102
+BNY Mellon,Business Analyst,3,8.5,4.5,17.5,101
+Optum,Business Analyst,2,8.6,4.8,17.1,100
+Ola Cabs,Business Analyst,0,11.3,7.7,15.0,99
+UBS,Business Analyst,2,14.5,7.5,23.5,97
+Odessa,Business Analyst,1,11.0,8.4,13.0,96
+bnp paribas india solutions,Business Analyst,3,10.2,6.5,15.0,96
+UnitedHealth,Business Analyst,2,8.3,5.0,13.0,95
+HCL Technologies BPO Services,Business Analyst,1,2.3,1.6,4.0,95
+Ramco Systems,Business Analyst,1,7.6,4.5,10.5,94
+Tredence,Business Analyst,0,6.9,6.1,8.5,92
+Novartis Healthcare,Business Analyst,1,10.0,7.0,14.2,92
+Atos Syntel,Business Analyst,2,7.6,4.0,13.0,92
+Cisco Systems,Business Analyst,2,12.5,6.0,20.5,90
+ITC Infotech India,Business Analyst,1,7.8,4.5,14.0,90
+Deutsche Bank,Business Analyst,2,9.1,3.3,19.0,89
+Dell,Business Analyst,2,7.0,4.6,10.2,89
+Paytm,Business Analyst,1,7.7,3.9,15.0,89
+3i Infotech,Business Analyst,1,6.1,3.9,8.8,88
+KPMG,Business Analyst,1,8.2,3.6,16.0,87
+Fiserv,Business Analyst,3,11.6,7.0,20.0,86
+Zensar Technologies,Business Analyst,2,6.7,4.1,14.5,85
+Legato Health Technologies,Business Analyst,3,8.0,5.0,14.0,85
+Swiggy,Business Analyst,1,13.2,8.0,16.5,85
+GEP Worldwide,Business Analyst,0,6.4,5.0,8.5,84
+Intellect Design Arena,Business Analyst,2,11.2,5.8,16.7,83
+Standard Chartered Global Business Services,Business Analyst,2,12.7,5.6,23.2,81
+ZS,Business Analyst,1,9.6,7.0,12.8,80
+Concentrix Corporation,Business Analyst,1,5.4,2.8,12.0,80
+Reliance jio,Business Analyst,1,6.8,3.6,15.0,79
+NatWest Group,Business Analyst,2,9.5,3.5,18.8,79
+IQVIA,Business Analyst,1,8.3,4.5,16.7,78
+PwC,Business Analyst,1,9.9,4.5,17.5,77
+ValueMomentum,Business Analyst,1,6.1,3.8,9.5,75
+ADP Solutions,Business Analyst,3,8.2,5.3,15.1,74
+Provana,Business Analyst,1,4.8,3.5,6.5,73
+ANR Software,Business Analyst,1,4.5,3.1,7.0,71
+WNS,Business Analyst,1,6.8,3.8,12.0,69
+Oracle Financial Services Software,Business Analyst,3,10.2,5.6,16.5,69
+RevGurus Info India,Business Analyst,0,8.3,5.8,11.0,68
+Sapiens,Business Analyst,2,12.5,8.0,16.7,67
+Etech Global Services,Business Analyst,1,6.4,4.4,8.4,67
+Citibank,Business Analyst,2,16.7,8.0,24.3,66
+Coforge,Business Analyst,5,16.1,8.3,24.0,66
+ABC,Business Analyst,3,13.6,5.2,25.0,63
+Merkle Sokrati,Business Analyst,0,4.5,4.2,5.0,61
+First Source,Business Analyst,1,4.4,2.7,7.0,60
+Meesho,Business Analyst,0,14.0,8.5,18.0,60
+Ebix Software India,Business Analyst,2,7.0,4.5,11.5,60
+Indus Valley Partners,Business Analyst,1,17.0,14.0,20.0,60
+Schlumberger,Business Analyst,3,14.5,9.0,21.0,59
+Capita,Business Analyst,1,5.9,2.3,13.0,58
+CRMnext,Business Analyst,1,6.6,5.0,8.0,58
+NeoSoft Technologies,Business Analyst,1,6.9,3.1,10.0,57
+NSE.IT,Business Analyst,1,6.8,3.5,12.5,56
+Nokia,Business Analyst,2,9.3,5.5,16.6,56
+Capco Technologies,Business Analyst,3,13.9,6.0,22.0,56
+eClerx,Business Analyst,1,3.7,2.3,9.3,55
+Affine Analytics,Business Analyst,0,6.8,6.0,8.3,55
+Exela Technologies,Business Analyst,3,8.3,5.1,12.0,54
+Analytics Quotient,Business Analyst,1,5.3,4.0,6.8,53
+NIIT Technologies,Business Analyst,3,11.1,7.0,17.8,53
+QualityKiosk Technologies,Business Analyst,2,7.7,3.6,13.0,53
+Fidelity Investment,Business Analyst,2,9.9,6.8,16.0,53
+Altisource,Business Analyst,2,5.5,3.3,9.0,52
+Polestar Solutions & Services India,Business Analyst,0,6.1,4.2,8.8,52
+Veeraraghavan & Company,Business Analyst,0,1.7,1.2,2.3,52
+Verizon,Business Analyst,3,10.5,6.3,16.3,51
+BYJU'S,Business Analyst,1,7.7,4.0,13.0,51
+Bank of America,Business Analyst,3,14.1,8.1,21.5,51
+Better.com,Business Analyst,1,7.8,6.0,11.2,51
+KJ System,Business Analyst,1,2.9,2.4,3.6,50
+ValueLabs,Business Analyst,4,11.3,6.1,18.5,50
+Xyz Company,Business Analyst,3,12.3,4.4,23.0,50
+IndusInd Bank,Business Analyst,2,8.0,4.0,14.3,49
+Vinculum Solutions,Business Analyst,1,8.8,6.0,13.0,49
+Confidential,Business Analyst,1,8.3,4.2,16.0,49
+Infosys BPM,Business Analyst,0,6.0,2.5,13.0,49
+General Mills,Business Analyst,2,9.7,7.0,12.0,48
+Yash Technologies,Business Analyst,4,8.9,6.1,12.3,48
+Shipco Transport,Business Analyst,1,3.4,2.1,5.0,48
+Aon,Business Analyst,2,5.4,3.5,9.6,48
+Persistent Systems,Business Analyst,4,12.5,8.5,18.4,48
+Unisys,Business Analyst,2,7.7,4.0,12.0,48
+Azentio,Business Analyst,0,7.1,4.3,11.0,47
+Synechron,Business Analyst,4,16.4,9.9,22.0,46
+Ford Motor,Business Analyst,2,8.1,2.9,14.0,46
+Birlasoft,Business Analyst,2,8.5,4.5,15.0,45
+Cybage,Business Analyst,5,14.6,10.1,20.0,45
+Lentra AI,Business Analyst,1,6.8,4.1,11.0,45
+N+A,Business Analyst,1,6.3,2.5,11.0,44
+IVY Comptech,Business Analyst,4,14.6,8.5,20.0,44
+S&P Global,Business Analyst,3,11.1,7.5,17.0,44
+Gartner,Business Analyst,1,14.2,10.0,19.0,44
+Acidaes Solutions,Business Analyst,2,7.0,5.0,10.0,43
+Udaan,Business Analyst,1,11.6,4.8,18.0,43
+Reliance Industries,Business Analyst,2,8.1,4.9,14.4,43
+Dell EMC,Business Analyst,2,6.6,3.8,10.1,43
+GlobalLogic,Business Analyst,2,9.0,2.5,20.0,43
+eClinicalWorks,Business Analyst,2,5.3,3.8,8.3,43
+ThoughtWorks,Business Analyst,2,14.7,8.5,26.0,43
+Landmark Group,Business Analyst,2,11.6,7.5,15.0,43
+Merilytics,Business Analyst,0,7.0,5.5,8.0,42
+Care Health Insurance,Business Analyst,0,5.9,3.3,8.4,42
+Epsilon,Business Analyst,2,9.7,6.0,16.5,41
+Gartner India Research and Advisory Services,Business Analyst,2,15.4,10.0,20.0,41
+Globant,Business Analyst,3,13.3,9.0,20.9,41
+Franklin Templeton Investments,Business Analyst,4,8.2,4.7,12.5,40
+Atidiv,Business Analyst,1,3.0,2.2,4.0,40
+Maersk,Business Analyst,4,8.9,5.0,16.0,40
+Pboplus Consulting Services,Business Analyst,0,4.0,3.0,5.2,40
+Reliance Retail,Business Analyst,1,7.0,3.5,13.0,40
+Larsen & Toubro Limited,Business Analyst,0,8.5,3.8,14.0,40
+TEKsystems,Business Analyst,3,12.0,7.1,18.5,40
+Hindustan Unilever,Business Analyst,2,7.1,3.4,10.7,39
+Tata Communications,Business Analyst,1,5.0,2.9,9.2,39
+Ameriprise Financial,Business Analyst,1,5.9,3.9,9.3,39
+Goldman Sachs,Business Analyst,0,14.9,6.5,30.0,39
+Factspan Analytics,Business Analyst,1,8.1,6.5,10.0,39
+MSC Technology India,Business Analyst,1,4.3,2.9,5.7,39
+Simplify Healthcare,Business Analyst,1,5.8,4.0,9.5,39
+CMS Computers Limited (INDIA),Business Analyst,1,4.0,2.6,6.0,39
+Fluentgrid,Business Analyst,2,5.5,3.2,8.8,38
+Bajaj Finserv,Business Analyst,1,9.0,3.8,13.0,38
+Ericsson,Business Analyst,3,9.7,5.1,16.0,38
+Sonata Software,Business Analyst,1,7.8,5.0,11.5,37
+CitiusTech,Business Analyst,2,9.0,6.4,12.1,37
+R1 RCM,Business Analyst,1,3.8,2.7,6.7,37
+TCS,Data Analyst,1,4.7,2.4,8.9,1600
+Cognizant,Data Analyst,1,5.5,2.9,8.3,1200
+Accenture,Data Analyst,1,5.2,2.3,11.0,1100
+Capgemini,Data Analyst,0,4.6,3.0,9.0,485
+Wipro,Data Analyst,1,4.8,2.2,9.0,475
+GlobalLogic,Data Analyst,1,2.5,2.0,3.5,415
+Tech Mahindra,Data Analyst,1,4.6,2.2,7.5,397
+Amazon,Data Analyst,1,5.2,2.5,15.3,380
+Infosys,Data Analyst,1,5.7,3.4,12.0,323
+HCL Technologies,Data Analyst,1,4.5,2.4,9.5,320
+eClerx,Data Analyst,0,2.5,2.0,3.9,302
+IBM,Data Analyst,2,7.6,4.0,15.5,297
+Ernst & Young,Data Analyst,1,5.8,3.4,10.5,297
+Flipkart,Data Analyst,1,5.9,3.2,12.0,241
+Genpact,Data Analyst,1,4.7,2.5,9.0,228
+Optum,Data Analyst,2,12.8,6.0,19.0,219
+Concentrix Corporation,Data Analyst,1,3.9,2.4,6.3,209
+Deloitte,Data Analyst,1,7.6,4.3,13.0,202
+Zen3 Info Solutions,Data Analyst,1,3.1,2.2,4.2,188
+Unilog Content Solutions ( P),Data Analyst,1,2.5,2.0,3.2,181
+Cogencis Information Services,Data Analyst,1,1.7,1.2,2.6,175
+UnitedHealth,Data Analyst,2,10.7,3.3,18.0,171
+Qualsquad Infotech,Data Analyst,0,2.0,1.1,3.0,149
+NTT DATA,Data Analyst,1,4.3,2.1,8.0,138
+InnovAccer,Data Analyst,0,9.2,5.0,13.0,137
+Teleperformance,Data Analyst,1,2.4,1.8,4.4,132
+Mindtree,Data Analyst,1,5.6,4.0,9.6,132
+Ericsson,Data Analyst,2,5.8,4.0,10.0,126
+Apex CoVantage,Data Analyst,0,1.8,1.1,3.0,123
+Tiger Analytics,Data Analyst,0,8.8,7.5,12.0,120
+Cyient,Data Analyst,1,3.4,1.8,6.7,119
+Urjanet Energy Solutions,Data Analyst,1,2.7,2.0,4.2,118
+HSBC,Data Analyst,1,8.0,3.4,12.4,117
+DXC Technology,Data Analyst,1,5.4,3.7,10.2,109
+QUADRANT RESOURCE LLC,Data Analyst,1,3.0,1.5,4.0,109
+PwC,Data Analyst,0,6.3,3.2,12.0,108
+LatentView Analytics,Data Analyst,0,6.3,5.0,9.0,104
+EXL Service,Data Analyst,1,5.0,2.2,9.1,102
+KPMG,Data Analyst,1,6.7,3.0,12.0,100
+WNS,Data Analyst,1,5.2,2.0,8.9,98
+Myntra,Data Analyst,1,9.6,4.8,14.0,98
+IQVIA,Data Analyst,1,7.3,4.1,12.0,96
+Ugam Solution,Data Analyst,0,4.6,1.8,8.0,92
+Bharti Airtel,Data Analyst,1,4.6,2.6,11.0,90
+ICICI Bank,Data Analyst,1,4.9,2.5,10.0,82
+Walmart,Data Analyst,1,13.9,3.8,30.0,81
+JP Morgan Chase,Data Analyst,2,10.0,4.1,20.0,81
+Kantar,Data Analyst,1,4.2,3.0,5.7,79
+S&P Global,Data Analyst,1,4.4,3.1,8.0,79
+Axtria,Data Analyst,0,8.8,6.0,13.5,77
+L&T Infotech,Data Analyst,1,6.6,3.8,14.5,77
+Nielsen,Data Analyst,1,4.0,2.4,7.3,75
+Citicorp,Data Analyst,1,12.2,8.5,17.1,75
+Morningstar,Data Analyst,0,3.6,3.0,4.8,74
+TheMathCompany,Data Analyst,0,5.2,4.5,8.0,73
+Hewlett-Packard Enterprise,Data Analyst,2,6.6,3.5,10.0,72
+Datamatics Global Services,Data Analyst,0,2.1,1.0,5.4,72
+HERE Technologies,Data Analyst,0,2.6,2.0,4.0,72
+HDFC Bank,Data Analyst,1,4.6,2.0,10.3,69
+Nvidia,Data Analyst,1,3.3,2.5,4.1,69
+Dell,Data Analyst,1,5.8,2.5,12.0,68
+Zensar Technologies,Data Analyst,1,4.4,2.9,6.5,67
+Vodafone Idea,Data Analyst,2,5.7,3.0,11.0,67
+Ardem Data Services,Data Analyst,0,1.9,1.1,3.0,67
+Fiserv,Data Analyst,2,11.5,6.0,17.0,66
+Verificient Technologies,Data Analyst,0,2.2,1.8,3.3,65
+CRG Solutions,Data Analyst,1,5.8,3.7,9.0,64
+Oracle,Data Analyst,1,5.8,3.1,13.9,64
+Google,Data Analyst,1,15.5,2.6,50.0,63
+Swiggy,Data Analyst,1,4.4,3.1,7.3,62
+Kriya It,Data Analyst,0,1.6,1.0,2.5,61
+Reliance jio,Data Analyst,1,5.6,3.5,10.5,58
+Mphasis,Data Analyst,1,5.1,2.1,9.5,58
+Wells Fargo India,Data Analyst,1,10.3,3.1,20.0,55
+FE fundinfo,Data Analyst,0,3.3,2.5,4.0,55
+Oyo Rooms,Data Analyst,1,6.5,3.4,11.5,54
+Competent Software,Data Analyst,1,3.1,2.0,4.1,54
+Udaan,Data Analyst,1,5.0,3.0,9.0,53
+Continental Automotive Components,Data Analyst,1,2.6,2.2,3.5,53
+E2OPEN,Data Analyst,2,4.1,3.2,5.7,53
+IHS Markit,Data Analyst,1,5.8,3.5,9.5,52
+Fidelity National Financial,Data Analyst,0,3.3,1.9,4.2,51
+Proziod Analytics,Data Analyst,1,3.5,3.0,4.5,51
+American Express,Data Analyst,1,9.5,3.2,18.0,50
+Bajaj Finserv,Data Analyst,0,6.5,2.0,12.0,49
+Optimint Solutions,Data Analyst,0,2.2,1.7,3.0,49
+Mu Sigma,Data Analyst,1,7.8,5.0,14.5,48
+Course5,Data Analyst,0,3.5,3.0,5.1,48
+Paytm,Data Analyst,2,6.0,3.0,12.5,48
+Straive,Data Analyst,0,2.4,1.8,3.0,48
+Honeywell Technology Solutions,Data Analyst,2,9.4,5.0,13.0,47
+Intelligent Image Management Inc,Data Analyst,0,1.4,0.2,2.0,47
+UnitedLex,Data Analyst,1,3.1,2.5,4.2,47
+Fidelity National Information Services,Data Analyst,1,5.0,2.7,8.1,46
+Barclays,Data Analyst,1,11.2,6.5,19.0,46
+Novartis Healthcare,Data Analyst,2,10.3,6.7,14.2,46
+R1 RCM,Data Analyst,1,3.4,2.3,5.5,45
+Nokia,Data Analyst,0,4.2,2.2,8.0,45
+Bahar Infocons,Data Analyst,1,2.2,1.4,3.1,45
+Axis Bank,Data Analyst,0,8.2,4.0,14.0,45
+Freelancer.com,Data Analyst,1,3.7,1.5,7.0,45
+Virtusa Consulting Services,Data Analyst,1,4.2,2.2,8.8,44
+Aon,Data Analyst,0,4.6,2.9,8.5,43
+Conduent,Data Analyst,1,3.9,1.6,6.4,42
+Schneider Electric,Data Analyst,1,6.3,3.0,12.1,42
+Citibank,Data Analyst,0,10.4,4.1,15.8,42
+Sphera Solutions,Data Analyst,0,3.4,3.2,3.8,42
+Systech Solutions,Data Analyst,0,4.7,3.8,7.5,41
+Ford Motor,Data Analyst,1,9.6,5.0,13.1,41
+First Source,Data Analyst,1,2.7,1.5,4.9,40
+S&P Global Market Intelligence,Data Analyst,1,4.1,3.0,6.1,40
+UST,Data Analyst,2,7.4,3.8,12.0,40
+SG Analytics,Data Analyst,1,4.6,3.0,6.3,39
+Indegene,Data Analyst,1,9.0,7.5,10.9,38
+Cisco Systems,Data Analyst,3,9.0,4.0,21.7,38
+Huawei Technologies,Data Analyst,2,4.3,3.3,5.8,38
+Data Entry,Data Analyst,0,1.7,0.2,3.4,38
+Shell,Data Analyst,2,13.3,6.0,21.7,37
+Harman Connected Services,Data Analyst,2,6.0,3.5,12.6,37
+Johnson & Johnson,Data Analyst,1,5.0,3.0,10.5,37
+InSync Analytics,Data Analyst,1,2.5,1.9,3.3,37
+Larsen & Toubro Limited,Data Analyst,1,5.0,2.0,9.0,37
+Yardi Systems,Data Analyst,2,3.7,2.7,4.6,36
+Freelance Consultants,Data Analyst,1,3.8,1.8,6.1,36
+Brillio,Data Analyst,0,5.8,4.0,11.0,36
+Yodlee,Data Analyst,1,5.5,3.9,8.6,35
+ABC,Data Analyst,1,9.6,3.0,24.0,35
+JLL,Data Analyst,1,5.4,3.5,9.2,35
+Sapient Corporation,Data Analyst,2,7.9,5.0,12.0,35
+ZS,Data Analyst,1,10.6,7.0,16.0,35
+Uber,Data Analyst,1,13.0,6.5,30.0,35
+Numeratr,Data Analyst,0,3.0,2.0,4.4,35
+Yukthi Datasoft,Data Analyst,1,2.1,1.5,2.9,34
+Infosys BPM,Data Analyst,1,3.8,2.1,7.8,34
+Hexaware Technologies,Data Analyst,1,6.4,0.2,14.0,33
+Ganit Business Solutions,Data Analyst,0,6.0,6.0,6.0,33
+Fractal Analytics,Data Analyst,1,9.9,4.9,17.5,33
+CAMP Systems,Data Analyst,1,3.8,3.0,4.6,32
+Indium Software,Data Analyst,0,7.0,4.0,11.0,32
+Data Gyan,Data Analyst,0,1.8,1.5,2.0,32
+Randstad,Data Analyst,1,4.2,2.5,8.0,31
+Epsilon,Data Analyst,1,9.9,5.5,16.1,31
+N+A,Data Analyst,0,3.7,2.1,6.0,31
+The Smart Cube,Data Analyst,0,7.7,6.3,9.0,31
+Dataction Analytics,Data Analyst,0,2.6,1.9,3.5,31
+TSWRDC WOMEN'S DEGREE COLLEGE,Data Analyst,0,2.5,2.0,3.5,31
+LiquidHub,Data Analyst,0,2.6,1.4,5.0,30
+Sutherland Global Services,Data Analyst,1,4.8,2.8,7.3,30
+ValueLabs,Data Analyst,1,5.1,2.4,13.8,30
+HCL Technologies BPO Services,Data Analyst,1,2.9,1.9,5.0,30
+HUDL,Data Analyst,0,2.9,2.0,3.8,30
+Mercedes-Benz Research & Development India,Data Analyst,1,10.2,7.5,15.0,30
+Whitehat jr,Data Analyst,1,5.9,4.3,8.0,30
+Caterpillar Inc,Data Analyst,1,6.2,3.6,10.5,29
+General Mills,Data Analyst,0,7.0,5.3,9.2,29
+BYJU'S,Data Analyst,1,7.0,5.0,15.4,29
+Hinduja Global Solutions,Data Analyst,1,3.7,2.0,6.5,29
+Mercer,Data Analyst,0,4.8,2.3,8.5,29
+Bridgei2i Analytics Solutions,Data Analyst,0,5.3,4.5,7.8,29
+Annalect,Data Analyst,0,5.6,3.6,7.5,29
+Verizon,Data Analyst,1,11.4,6.4,17.8,28
+McKinsey & Company,Data Analyst,1,15.3,9.0,20.0,28
+ITC Infotech India,Data Analyst,0,7.9,3.7,16.0,28
+Vaco Binary Semantics,Data Analyst,0,3.7,2.4,6.0,28
+FedEx Express,Data Analyst,0,7.4,3.3,12.0,28
+Galytix Analytics,Data Analyst,0,6.0,6.0,6.0,28
+VeeTechnologies,Data Analyst,1,1.9,1.2,2.4,28
+APA Engineering,Data Analyst,0,2.0,1.5,3.1,27
+Tesco,Data Analyst,1,5.5,3.9,8.9,27
+UBS,Data Analyst,1,9.4,6.0,15.5,27
+BCG,Data Analyst,2,11.9,6.0,19.4,27
+Reliance Industries,Data Analyst,1,6.3,2.2,9.0,26
+Collegedunia,Data Analyst,1,4.0,3.0,5.4,26
+Thomson Reuters,Data Analyst,1,4.1,2.1,6.9,26
+Tata Communications,Data Analyst,0,3.9,2.1,5.1,26
+Cerner,Data Analyst,1,7.3,5.2,10.5,26
+Sandcube Analytics,Data Analyst,0,2.3,1.1,3.6,26
+Bank of America,Data Analyst,2,13.9,5.5,20.0,26
+Stats Systems India,Data Analyst,0,2.1,1.5,3.1,26
+Objectways Technologies,Data Analyst,0,1.5,1.2,2.0,26
+Target,Data Analyst,1,8.8,2.9,13.0,25
+PayPal,Data Analyst,1,17.2,8.0,30.0,25
+NISC Export Services,Data Analyst,1,3.2,2.3,5.0,25
+ANZ Banking Group,Data Analyst,2,9.8,4.4,15.6,25
+Hive,Data Analyst,0,4.2,3.5,5.8,25
+Crif High Mark Credit Information Services,Data Analyst,2,5.5,3.8,8.0,25
+Pacecom Technologies,Data Analyst,0,2.1,2.0,2.6,25
+TCS,Data Engineer,1,5.8,3.9,10.1,819
+IBM,Data Engineer,1,10.4,4.8,18.0,727
+L&T Infotech,Data Engineer,1,5.7,4.1,9.0,420
+Accenture,Data Engineer,1,9.0,5.0,16.8,332
+Cognizant,Data Engineer,1,7.5,4.5,13.3,292
+EC-Mobility,Data Engineer,1,2.1,1.8,2.6,259
+Capgemini,Data Engineer,1,7.4,4.0,13.5,231
+Infosys,Data Engineer,1,5.5,3.6,10.0,196
+Fractal Analytics,Data Engineer,2,11.8,8.0,18.0,184
+Wipro,Data Engineer,1,6.6,4.0,14.5,175
+Amazon,Data Engineer,2,22.0,11.0,40.0,166
+Quantiphi Analytics Solutions,Data Engineer,0,10.4,6.5,15.0,140
+Tech Mahindra,Data Engineer,2,6.5,4.2,13.0,130
+Mindtree,Data Engineer,1,6.0,3.9,9.9,124
+DXC Technology,Data Engineer,1,6.6,3.8,12.0,122
+Deloitte,Data Engineer,1,11.8,6.0,18.0,116
+Walmart,Data Engineer,3,22.1,15.0,31.9,88
+Optum,Data Engineer,2,11.1,7.9,16.8,80
+Shell,Data Engineer,1,17.2,8.0,24.0,79
+HCL Technologies,Data Engineer,1,9.0,3.5,18.0,79
+Futurense Technologies,Data Engineer,1,9.5,7.0,12.0,72
+Tiger Analytics,Data Engineer,1,14.0,7.0,21.0,69
+Teradata,Data Engineer,3,13.6,8.8,17.5,68
+Altimetrik,Data Engineer,1,12.6,6.5,22.0,59
+Ernst & Young,Data Engineer,2,12.8,5.2,20.0,59
+Maersk,Data Engineer,2,17.0,7.8,27.8,55
+UnitedHealth,Data Engineer,2,10.3,6.3,17.3,53
+Genpact,Data Engineer,1,6.8,3.2,14.0,47
+PayPal,Data Engineer,4,21.6,12.8,31.0,44
+Enquero,Data Engineer,1,9.5,6.2,15.0,41
+DataMetica,Data Engineer,0,6.4,4.0,10.7,41
+Ericsson,Data Engineer,2,10.6,5.3,17.5,40
+GE,Data Engineer,3,12.8,9.6,16.0,39
+Target,Data Engineer,0,12.9,10.0,17.7,38
+Brillio,Data Engineer,0,7.7,4.5,13.3,38
+ZS,Data Engineer,1,11.7,9.0,16.0,37
+Hewlett-Packard Enterprise,Data Engineer,2,8.4,4.5,18.0,36
+Reliance jio,Data Engineer,1,8.2,4.5,13.0,35
+Sapient Corporation,Data Engineer,2,13.5,9.2,17.0,34
+Larsen & Toubro Limited,Data Engineer,1,5.8,4.0,10.5,34
+JP Morgan Chase,Data Engineer,4,18.7,8.0,29.0,32
+Societe Generale,Data Engineer,2,16.8,9.6,23.0,31
+Bajaj Finserv,Data Engineer,0,10.9,8.0,12.5,30
+Bharti Airtel,Data Engineer,2,4.0,3.0,7.5,30
+Bank of America,Data Engineer,2,15.1,8.1,22.0,30
+Mphasis,Data Engineer,1,10.1,4.2,19.0,30
+Fragma Data Systems,Data Engineer,0,5.5,3.5,11.9,30
+NTT DATA,Data Engineer,2,10.4,4.1,25.0,29
+PwC,Data Engineer,1,10.0,5.5,16.5,29
+KPMG,Data Engineer,2,12.3,7.0,18.0,28
+UST,Data Engineer,1,9.8,3.5,17.0,27
+Virtusa Consulting Services,Data Engineer,1,9.0,4.2,20.0,27
+DBS Bank,Data Engineer,2,13.6,9.1,24.0,27
+Koch Business Solutions,Data Engineer,4,23.6,12.0,34.0,27
+Lowe's,Data Engineer,1,12.1,10.0,14.3,26
+BA Continuum,Data Engineer,4,16.5,12.0,22.8,26
+Dell,Data Engineer,1,12.8,5.5,20.0,26
+Data Semantics,Data Engineer,3,8.9,4.5,15.5,25
+BlazeClan Technologies,Data Engineer,0,5.5,3.2,9.6,24
+Microsoft Corporation,Data Engineer,3,25.1,13.0,40.1,24
+DataWeave,Data Engineer,1,8.2,5.5,12.0,23
+Celebal Technologies,Data Engineer,0,5.5,4.5,10.0,23
+SpringML,Data Engineer,1,9.7,5.5,14.0,23
+TEKsystems,Data Engineer,1,9.7,6.0,18.0,23
+NatWest Group,Data Engineer,2,20.4,11.1,32.0,23
+Saama Technologies,Data Engineer,2,9.7,6.0,14.5,22
+GE Aviation,Data Engineer,2,12.2,9.0,16.0,22
+Affine Analytics,Data Engineer,0,7.7,6.0,12.0,22
+Wells Fargo India,Data Engineer,3,15.2,10.1,22.0,21
+EXL Service,Data Engineer,2,10.3,6.0,14.1,20
+McKinsey & Company,Data Engineer,2,18.5,10.0,25.0,20
+Cisco Systems,Data Engineer,3,19.3,12.0,28.0,20
+IDFC FIRST Bank,Data Engineer,1,15.4,8.5,21.9,20
+ValueLabs,Data Engineer,1,10.3,5.0,23.5,20
+Paytm,Data Engineer,2,13.9,5.8,23.0,20
+Blackbuck Insights,Data Engineer,0,4.2,2.5,8.5,20
+Lumen Technologies,Data Engineer,1,6.6,4.5,9.2,20
+Micron Technology,Data Engineer,3,12.9,8.4,18.0,20
+GE Healthcare,Data Engineer,3,12.3,10.0,17.0,19
+IQVIA,Data Engineer,2,10.5,5.5,15.0,19
+SG Analytics,Data Engineer,0,7.3,5.2,12.0,19
+Wavicle Data Solutions,Data Engineer,2,5.1,3.5,7.2,19
+Mercedes-Benz Research & Development India,Data Engineer,1,13.1,7.0,19.0,19
+LatentView Analytics,Data Engineer,0,7.2,5.3,12.0,19
+Schlumberger,Data Engineer,2,13.7,6.5,22.5,19
+Adobe,Data Engineer,3,23.7,14.0,34.0,18
+Commonwealth Bank of Australia,Data Engineer,2,19.9,9.9,28.8,18
+NCR Corporation,Data Engineer,1,9.5,6.2,13.5,18
+ITC Infotech India,Data Engineer,1,6.8,4.1,13.0,18
+Novartis Healthcare,Data Engineer,2,15.0,9.5,19.5,18
+Legato Health Technologies,Data Engineer,2,10.8,8.3,13.5,18
+Honeywell Technology Solutions,Data Engineer,0,11.2,5.0,26.0,17
+Hexaware Technologies,Data Engineer,1,11.7,3.5,23.5,17
+Impetus Technologies,Data Engineer,1,13.1,11.5,16.0,17
+Bridgei2i Analytics Solutions,Data Engineer,0,6.7,5.0,10.0,17
+Verizon,Data Engineer,1,10.5,5.6,15.5,16
+Systech Solutions,Data Engineer,0,4.1,3.3,4.5,16
+Ab Inbev,Data Engineer,4,16.5,8.2,24.0,16
+Neal Analytics,Data Engineer,1,10.5,6.8,16.0,16
+TheMathCompany,Data Engineer,2,9.3,7.0,13.2,16
+Atos Syntel,Data Engineer,2,7.3,3.8,12.0,16
+Lumiq.ai,Data Engineer,0,8.1,6.0,9.5,16
+Axis Bank,Data Engineer,0,11.1,7.7,14.7,16
+Google,Data Engineer,3,45.3,16.5,93.5,16
+Maersk Line,Data Engineer,2,12.8,8.0,21.0,15
+AstraZeneca,Data Engineer,1,9.3,6.8,13.5,15
+Amdocs,Data Engineer,0,8.9,6.1,13.0,15
+MasterCard,Data Engineer,0,15.1,13.0,18.0,15
+Morgan Stanley,Data Engineer,3,20.5,11.0,26.0,14
+Tavant Technologies,Data Engineer,1,10.1,5.8,20.0,14
+Flipkart,Data Engineer,2,17.5,9.5,25.0,14
+Michelin,Data Engineer,0,9.8,7.7,11.3,14
+Concentrix Corporation,Data Engineer,1,3.7,2.6,4.5,14
+Siemens,Data Engineer,1,12.9,6.8,16.0,14
+Mu Sigma,Data Engineer,1,8.4,5.5,12.0,13
+Expedia,Data Engineer,4,27.6,20.0,40.0,13
+Decision Point,Data Engineer,0,5.9,4.8,7.0,13
+Adidas,Data Engineer,1,23.0,14.5,34.0,13
+Nokia,Data Engineer,1,10.7,3.6,24.5,13
+Oil Field Instrumentation,Data Engineer,6,6.9,1.2,11.1,13
+Atos,Data Engineer,2,8.5,3.7,17.8,13
+Bitwise Solutions,Data Engineer,0,6.1,3.8,9.0,13
+Ford Motor,Data Engineer,0,10.1,5.7,15.9,13
+Persistent Systems,Data Engineer,1,11.6,4.2,20.4,13
+Indium Software,Data Engineer,0,6.8,3.6,11.5,13
+Citicorp,Data Engineer,2,17.9,13.5,20.0,13
+The Data Team,Data Engineer,1,11.5,8.5,15.0,13
+Cittabase Solutions,Data Engineer,3,7.9,5.0,10.3,13
+NIKE,Data Engineer,3,21.3,14.1,29.0,13
+Kyndryl,Data Engineer,2,12.8,8.5,16.0,13
+Dunnhumby,Data Engineer,1,12.3,8.7,18.5,12
+Advance Auto Parts,Data Engineer,3,13.3,10.2,15.5,12
+Rackspace,Data Engineer,3,16.3,11.0,21.6,12
+Tredence,Data Engineer,2,11.4,7.0,16.0,12
+Expert Global Solutions,Data Engineer,0,2.1,1.1,3.1,12
+Cerner,Data Engineer,2,9.9,6.0,14.0,12
+Searce Cosourcing Services,Data Engineer,1,7.4,5.0,12.5,12
+Eli Lilly and Company,Data Engineer,3,18.4,16.0,22.0,12
+ValueMomentum,Data Engineer,1,10.6,4.5,21.3,12
+InfoStretch,Data Engineer,1,10.5,4.2,18.0,12
+Nagarro,Data Engineer,2,13.1,7.0,25.0,12
+KPI Partners,Data Engineer,1,12.0,5.0,22.0,12
+HSBC,Data Engineer,1,9.7,6.5,18.0,12
+Bosch Global Software Technologies,Data Engineer,1,7.1,3.8,14.0,11
+Axtria,Data Engineer,1,11.4,7.5,15.3,11
+Visa,Data Engineer,1,28.7,16.5,37.0,11
+Happiest Minds Technologies,Data Engineer,0,8.0,4.0,14.8,11
+BYJU'S,Data Engineer,1,9.7,4.5,19.5,11
+Yash Technologies,Data Engineer,0,5.3,3.2,8.0,11
+GE Digital,Data Engineer,4,12.6,8.3,18.3,11
+GSK Pharmaceuticals,Data Engineer,5,23.1,19.0,27.0,11
+Rakuten,Data Engineer,0,13.3,8.5,18.5,11
+InnovAccer,Data Engineer,1,8.2,5.0,15.0,11
+nThrive Global Solutions,Data Engineer,2,11.8,7.8,17.6,11
+AI Touch,Data Engineer,0,2.3,2.0,3.0,11
+Autodesk,Data Engineer,0,26.5,6.4,40.0,11
+Knoema IT Solutions,Data Engineer,0,3.3,2.0,4.1,11
+Ecolab Digital Center,Data Engineer,2,11.5,8.5,18.0,11
+Apple,Data Engineer,3,25.0,17.0,35.0,11
+AVASOFT,Data Engineer,0,4.0,3.5,4.9,10
+i2e Consulting,Data Engineer,2,13.1,9.0,16.5,10
+Birlasoft,Data Engineer,2,11.1,5.2,20.1,10
+EPAM Systems,Data Engineer,4,17.3,8.8,24.0,10
+Xyz Company,Data Engineer,1,12.3,6.0,21.0,10
+Colgate Palmolive,Data Engineer,1,10.7,6.0,15.0,10
+BCG,Data Engineer,2,17.2,14.5,19.5,10
+Apisero,Data Engineer,1,13.5,8.0,18.0,10
+Fidelity Investment,Data Engineer,1,13.3,11.0,16.7,10
+Oracle,Data Engineer,2,14.6,7.0,25.0,10
+Accion Labs,Data Engineer,3,18.1,8.0,30.0,9
+Dun & Bradstreet,Data Engineer,3,11.4,8.6,15.4,9
+Webhelp,Data Engineer,3,10.7,8.5,14.0,9
+Ags Infotech,Data Engineer,2,5.0,4.4,5.5,9
+Synechron,Data Engineer,4,17.3,12.5,24.0,9
+GEP Worldwide,Data Engineer,2,13.0,10.1,15.0,9
+Principal Global Services,Data Engineer,1,10.2,9.5,11.1,9
+Algonomy,Data Engineer,1,7.5,5.0,13.6,9
+Sigmoid Analytics,Data Engineer,1,15.0,12.8,18.5,9
+Vodafone Idea,Data Engineer,1,11.2,2.1,18.0,9
+Clairvoyant India,Data Engineer,2,10.5,5.0,17.0,9
+Aktrix Technologies,Data Engineer,0,4.1,3.0,5.5,9
+ThoughtWorks,Data Engineer,1,15.7,10.0,19.4,9
+DUNNHUMBY IT SERVICES INDIA,Data Engineer,1,11.9,9.0,14.9,9
+Baker Hughes,Data Engineer,3,14.8,12.0,16.5,9
+Denodo Technologies,Data Engineer,0,8.0,6.0,10.5,9
+Hashedin By Deloitte,Data Engineer,2,15.0,11.1,19.0,9
+Red Hat,Data Engineer,2,12.4,4.5,17.6,8
+HDFC Bank,Data Engineer,2,9.0,6.5,12.5,8
+Accenture,Senior Data Scientist,3,18.9,10.5,30.5,80
+TCS,Senior Data Scientist,4,16.7,8.6,30.0,79
+Cognizant,Senior Data Scientist,4,17.9,12.0,25.2,57
+Fractal Analytics,Senior Data Scientist,4,25.6,18.0,32.0,47
+Ab Inbev,Senior Data Scientist,3,28.0,22.0,35.0,44
+Wipro,Senior Data Scientist,4,16.1,8.0,30.0,43
+Deloitte,Senior Data Scientist,5,21.2,14.0,35.0,42
+Walmart,Senior Data Scientist,5,43.0,30.0,65.0,32
+Amazon,Senior Data Scientist,5,41.5,26.0,75.0,30
+UnitedHealth,Senior Data Scientist,4,23.0,15.6,30.5,30
+Ernst & Young,Senior Data Scientist,4,21.4,15.0,30.0,29
+Optum,Senior Data Scientist,5,26.2,18.0,36.0,28
+Impact Analytics,Senior Data Scientist,2,13.4,9.0,19.0,28
+Incedo,Senior Data Scientist,3,18.9,15.0,25.0,26
+IBM,Senior Data Scientist,5,24.4,14.0,36.0,25
+Target,Senior Data Scientist,2,23.8,15.5,30.0,25
+Infosys,Senior Data Scientist,4,18.1,9.0,30.0,25
+TVS Credit Services,Senior Data Scientist,4,14.7,11.5,21.0,24
+Ericsson,Senior Data Scientist,7,30.2,14.2,50.6,22
+Microsoft Corporation,Senior Data Scientist,4,56.4,30.0,100.0,22
+HCL Technologies,Senior Data Scientist,4,19.3,14.4,25.0,22
+Capgemini,Senior Data Scientist,4,16.8,11.5,26.0,22
+Dunnhumby,Senior Data Scientist,3,15.4,12.0,22.0,21
+Birlasoft,Senior Data Scientist,3,14.3,8.0,22.3,20
+Tech Mahindra,Senior Data Scientist,4,16.4,7.1,25.0,20
+Affine Analytics,Senior Data Scientist,1,9.9,7.6,16.0,20
+Wolters Kluwer,Senior Data Scientist,6,23.7,18.0,30.0,19
+Harman Connected Services,Senior Data Scientist,4,16.0,11.5,22.0,19
+L&T Infotech,Senior Data Scientist,2,20.0,12.3,28.0,19
+Reliance jio,Senior Data Scientist,4,30.0,18.5,46.0,18
+Sapient Corporation,Senior Data Scientist,2,21.1,14.2,28.5,18
+Coforge,Senior Data Scientist,4,15.0,15.0,15.2,18
+Lowe's,Senior Data Scientist,4,25.0,16.0,33.0,17
+Blue Yonder,Senior Data Scientist,2,31.6,18.0,50.0,17
+Bosch Global Software Technologies,Senior Data Scientist,2,24.1,16.1,30.0,16
+Nielsen,Senior Data Scientist,2,9.9,7.9,13.7,16
+Oracle,Senior Data Scientist,3,25.2,20.0,37.0,16
+Happiest Minds Technologies,Senior Data Scientist,5,16.4,9.0,26.0,15
+DXC Technology,Senior Data Scientist,7,17.1,11.0,25.0,15
+PayPal,Senior Data Scientist,6,40.7,30.0,45.0,15
+Citibank,Senior Data Scientist,4,22.8,16.0,30.0,15
+Innominds Software,Senior Data Scientist,4,18.6,13.5,27.5,14
+Bajaj Finserv,Senior Data Scientist,1,17.6,10.0,27.8,14
+Honeywell Technology Solutions,Senior Data Scientist,2,18.4,10.0,35.0,14
+eClerx,Senior Data Scientist,2,15.3,11.0,21.6,14
+VMware Software,Senior Data Scientist,2,23.1,16.0,36.5,14
+PwC,Senior Data Scientist,4,21.2,13.0,30.0,14
+EXL Service,Senior Data Scientist,3,19.5,14.5,30.0,13
+Mercedes-Benz Research & Development India,Senior Data Scientist,3,18.0,10.0,35.0,13
+Mindtree,Senior Data Scientist,5,17.8,9.0,28.1,13
+Wells Fargo India,Senior Data Scientist,5,23.1,14.0,30.0,13
+Genpact,Senior Data Scientist,4,24.2,10.0,35.0,12
+Course5,Senior Data Scientist,3,11.7,9.0,17.0,12
+JP Morgan Chase,Senior Data Scientist,5,27.7,14.0,51.0,12
+MasterCard,Senior Data Scientist,2,25.5,18.2,36.0,12
+GE Healthcare,Senior Data Scientist,3,28.0,24.0,33.0,11
+IHS Markit,Senior Data Scientist,5,22.5,16.0,29.0,11
+NIIT Technologies,Senior Data Scientist,2,15.3,15.0,16.0,11
+Gramener,Senior Data Scientist,2,14.4,10.0,20.8,11
+Ford Motor,Senior Data Scientist,4,17.6,16.4,19.5,11
+TheMathCompany,Senior Data Scientist,4,14.8,12.0,18.0,11
+Legato Health Technologies,Senior Data Scientist,4,21.2,15.6,26.0,11
+Dell,Senior Data Scientist,3,23.2,15.0,32.0,11
+Great Learning,Senior Data Scientist,3,12.3,11.0,14.0,11
+Morningstar,Senior Data Scientist,4,19.7,16.2,24.6,10
+Hewlett-Packard Enterprise,Senior Data Scientist,3,20.7,17.0,30.0,10
+Tredence,Senior Data Scientist,3,18.4,12.4,26.0,10
+UST,Senior Data Scientist,3,12.1,10.3,16.0,10
+ValueLabs,Senior Data Scientist,3,21.1,10.3,26.5,10
+Novartis Healthcare,Senior Data Scientist,5,30.5,16.0,51.0,10
+Vodafone Idea,Senior Data Scientist,4,22.7,13.1,32.7,10
+Nagarro,Senior Data Scientist,2,18.0,14.3,25.0,10
+HERE Technologies,Senior Data Scientist,6,27.1,22.5,30.0,9
+Globant,Senior Data Scientist,2,17.8,13.0,26.0,9
+Baker Hughes,Senior Data Scientist,3,27.4,23.0,32.0,9
+Tiger Analytics,Senior Data Scientist,5,22.2,18.0,27.5,9
+Epsilon,Senior Data Scientist,4,23.2,19.0,26.0,8
+AntWorks,Senior Data Scientist,3,20.6,14.0,30.0,8
+Altimetrik,Senior Data Scientist,4,18.3,12.0,26.0,8
+Info Edge,Senior Data Scientist,1,30.9,21.0,37.0,8
+Sigmoid Analytics,Senior Data Scientist,2,22.5,15.0,30.0,8
+Eli Lilly and Company,Senior Data Scientist,4,26.8,22.5,32.0,8
+Lam Research,Senior Data Scientist,3,16.5,13.9,20.0,8
+GE Aviation,Senior Data Scientist,5,22.1,14.5,29.0,8
+Iris Software,Senior Data Scientist,6,23.0,17.0,27.0,8
+Claim Genius,Senior Data Scientist,3,21.4,18.4,27.0,8
+ZS,Senior Data Scientist,1,18.0,14.5,24.0,8
+Mphasis,Senior Data Scientist,2,13.3,11.0,15.4,8
+NielsenIQ,Senior Data Scientist,3,8.7,8.0,9.4,8
+Mu Sigma,Senior Data Scientist,3,14.5,12.3,15.0,7
+BNY Mellon,Senior Data Scientist,1,16.9,5.2,25.0,7
+Yash Technologies,Senior Data Scientist,5,18.4,12.1,23.5,7
+Franklin Templeton Investments,Senior Data Scientist,7,27.3,22.0,32.0,7
+Philips,Senior Data Scientist,5,22.6,19.0,25.9,7
+DBS Bank,Senior Data Scientist,4,20.6,16.5,25.0,7
+International School of Engineering,Senior Data Scientist,9,20.2,15.0,25.0,7
+Johnson Controls,Senior Data Scientist,4,25.1,18.5,32.0,7
+Bajaj Finance,Senior Data Scientist,1,20.0,16.0,30.0,7
+Ganit Business Solutions,Senior Data Scientist,5,18.9,15.5,21.5,7
+Xoriant,Senior Data Scientist,6,18.6,15.0,23.5,7
+o9 Solutions,Senior Data Scientist,4,21.5,13.5,28.0,7
+Verizon,Senior Data Scientist,7,26.7,11.0,37.0,6
+Shell,Senior Data Scientist,6,29.8,22.0,35.5,6
+Zensar Technologies,Senior Data Scientist,4,18.2,14.0,22.0,6
+McKinsey & Company,Senior Data Scientist,6,18.2,1.0,31.0,6
+Apexon,Senior Data Scientist,4,10.3,9.0,11.1,6
+GE,Senior Data Scientist,4,23.1,16.0,30.0,6
+Johnson & Johnson,Senior Data Scientist,5,24.1,17.0,35.0,6
+Cerner,Senior Data Scientist,6,28.9,23.7,35.8,6
+Algonomy,Senior Data Scientist,2,28.3,23.0,32.0,6
+Ecolab Food Safety & Hygiene Solutions,Senior Data Scientist,4,13.9,11.5,18.0,6
+L&T Technology Services,Senior Data Scientist,4,15.2,9.0,24.0,6
+American Express,Senior Data Scientist,3,23.3,22.0,25.1,6
+Yum!,Senior Data Scientist,2,15.3,11.0,17.8,6
+Indium Software,Senior Data Scientist,2,14.5,8.8,20.0,6
+Cummins,Senior Data Scientist,3,23.2,17.8,29.9,6
+Eversana,Senior Data Scientist,4,14.3,12.0,17.8,6
+Paytm,Senior Data Scientist,3,31.6,27.0,40.0,6
+Citicorp,Senior Data Scientist,6,28.3,21.0,35.0,6
+Quantium Analytics,Senior Data Scientist,5,25.0,24.0,27.0,6
+MKS Vision,Senior Data Scientist,7,18.1,15.0,22.0,6
+Oyo Rooms,Senior Data Scientist,3,31.0,20.0,42.0,5
+Yodlee,Senior Data Scientist,2,32.1,27.0,36.0,5
+CitiusTech,Senior Data Scientist,7,17.8,15.0,19.5,5
+SAP,Senior Data Scientist,7,36.6,17.2,51.0,5
+Teleperformance,Senior Data Scientist,3,16.2,10.0,20.0,5
+V2 Solutions,Senior Data Scientist,2,8.5,8.5,8.6,5
+Dun & Bradstreet,Senior Data Scientist,2,11.9,9.5,13.5,5
+Nvidia,Senior Data Scientist,2,21.3,10.0,28.0,5
+AlgoAnalytics Financial Consultancy,Senior Data Scientist,3,18.9,16.5,20.7,5
+Reliance Industries,Senior Data Scientist,5,10.0,9.0,11.0,5
+Scienaptic Systems,Senior Data Scientist,6,19.7,15.0,23.5,5
+Freelance Consultants,Senior Data Scientist,7,31.7,18.6,42.0,5
+Decision Point,Senior Data Scientist,3,22.4,19.0,25.0,5
+IDFC FIRST Bank,Senior Data Scientist,4,20.8,14.0,26.0,5
+Thomson Reuters,Senior Data Scientist,4,18.4,10.0,27.5,5
+Synechron,Senior Data Scientist,3,12.0,9.5,16.0,5
+Akamai Technologies,Senior Data Scientist,4,27.3,22.5,34.0,5
+Quest Global,Senior Data Scientist,4,22.8,14.0,41.0,5
+GEP Worldwide,Senior Data Scientist,6,24.4,22.0,32.0,5
+Hinduja Global Solutions,Senior Data Scientist,3,15.6,4.0,24.7,5
+ACL Digital,Senior Data Scientist,3,18.8,10.7,25.0,5
+Innova Solutions,Senior Data Scientist,4,39.7,6.0,97.0,5
+Automatic Data Processing,Senior Data Scientist,9,34.4,27.0,39.4,5
+Brillio,Senior Data Scientist,4,21.2,12.0,34.0,5
+Boeing,Senior Data Scientist,8,27.6,25.2,30.0,5
+Flipkart,Senior Data Scientist,5,82.0,55.0,100.0,5
+ITC Infotech India,Senior Data Scientist,3,14.9,12.0,18.5,5
+Decision Minds,Senior Data Scientist,5,19.0,13.0,22.4,5
+Neal Analytics,Senior Data Scientist,4,23.6,21.0,29.0,5
+HALODOC,Senior Data Scientist,2,27.4,18.0,38.0,5
+Samsung Research,Senior Data Scientist,2,31.7,20.5,40.0,5
+Neewee Analytics,Senior Data Scientist,3,14.9,12.1,21.5,5
+Subex,Senior Data Scientist,4,25.2,11.8,37.0,5
+BCG,Senior Data Scientist,3,20.2,19.8,21.5,5
+Hitachi Vantara,Senior Data Scientist,7,24.6,18.7,35.0,5
+ZF Group,Senior Data Scientist,2,16.8,14.5,20.3,5
+DUNNHUMBY IT SERVICES INDIA,Senior Data Scientist,2,12.3,11.0,15.0,5
+Decimal Point Analytics,Senior Data Scientist,2,20.2,12.2,24.0,5
+Koch Business Solutions,Senior Data Scientist,4,39.6,23.0,51.0,5
+Noodle.Ai,Senior Data Scientist,2,21.7,18.0,26.0,5
+Publicis,Senior Data Scientist,5,18.0,15.0,28.0,5
+Ecolab Digital Center,Senior Data Scientist,4,22.7,19.3,26.1,5
+PepsiCo,Senior Data Scientist,8,29.5,19.0,39.5,5
+TEKsystems,Senior Data Scientist,3,18.2,9.0,23.0,5
+Chubb Group,Senior Data Scientist,4,16.6,13.5,21.0,5
+Amnet Digital,Senior Data Scientist,2,11.8,1.0,18.0,5
+Blend360,Senior Data Scientist,5,30.4,26.3,35.0,5
+Kyndryl,Senior Data Scientist,3,44.4,11.6,93.0,5
+HSBC,Senior Data Scientist,0,24.6,22.0,28.0,5
+Chegg,Senior Data Scientist,3,32.2,29.9,35.0,5
+First Source,Senior Data Scientist,10,29.0,28.0,30.0,4
+Caterpillar Inc,Senior Data Scientist,9,22.8,20.3,24.0,4
+Pitney Bowes,Senior Data Scientist,3,17.5,14.1,22.0,4
+MSCI,Senior Data Scientist,6,38.4,35.4,42.0,4
+Accolite Digital,Senior Data Scientist,2,12.8,11.0,14.0,4
+Adobe,Senior Data Scientist,8,40.0,30.0,50.0,4
+Omega Healthcare,Senior Data Scientist,7,14.1,10.8,15.8,4
+Western Union,Senior Data Scientist,4,22.2,20.0,25.0,4
+HDFC Bank,Senior Data Scientist,6,25.1,15.2,33.0,4
+Tata Motors,Senior Data Scientist,4,11.5,5.8,14.0,4
+EdgeVerve Systems,Senior Data Scientist,5,20.4,12.0,27.5,4
+Aditya Birla Group,Senior Data Scientist,7,28.0,26.0,30.0,4
+Commonwealth Bank of Australia,Senior Data Scientist,4,31.8,27.0,35.0,4
+Swiss Re,Senior Data Scientist,5,26.9,11.9,34.5,4
+TCS,Senior Business Analyst,3,7.7,3.5,14.0,1100
+Accenture,Senior Business Analyst,3,10.3,5.5,15.4,1100
+Evalueserve,Senior Business Analyst,2,9.8,7.1,13.8,1000
+Cognizant,Senior Business Analyst,2,13.9,9.0,18.7,616
+HCL Technologies,Senior Business Analyst,4,11.9,6.4,18.5,384
+Tech Mahindra,Senior Business Analyst,4,9.9,5.5,16.5,382
+EXL Service,Senior Business Analyst,2,8.8,6.2,12.0,308
+Wipro,Senior Business Analyst,4,12.8,6.1,22.0,280
+Fidelity National Information Services,Senior Business Analyst,4,15.0,6.5,22.0,267
+Cgi Group,Senior Business Analyst,5,10.7,7.2,15.0,225
+L&T Infotech,Senior Business Analyst,3,11.7,7.0,17.3,223
+HSBC,Senior Business Analyst,6,17.1,9.2,24.0,219
+Capgemini,Senior Business Analyst,2,11.6,4.5,20.0,213
+Newgen Software Technologies,Senior Business Analyst,3,11.1,9.0,14.4,170
+IBM,Senior Business Analyst,3,12.4,5.1,22.0,158
+Quantiphi Analytics Solutions,Senior Business Analyst,2,15.0,11.3,19.0,152
+Tredence,Senior Business Analyst,2,11.2,9.0,14.0,150
+Conduent,Senior Business Analyst,4,8.8,6.0,13.0,146
+Temenos,Senior Business Analyst,5,13.2,9.5,17.1,145
+Amadeus,Senior Business Analyst,4,14.8,12.0,18.5,128
+Infosys,Senior Business Analyst,4,12.9,7.0,21.0,128
+American Express,Senior Business Analyst,2,9.2,5.0,18.5,118
+Deloitte,Senior Business Analyst,3,11.5,6.8,20.0,118
+DXC Technology,Senior Business Analyst,5,12.0,7.0,19.0,117
+Ernst & Young,Senior Business Analyst,3,14.1,6.3,22.7,110
+Exl India,Senior Business Analyst,1,9.0,6.8,12.0,109
+bnp paribas india solutions,Senior Business Analyst,6,14.6,8.6,21.0,94
+VMware Software,Senior Business Analyst,6,18.5,11.7,24.8,92
+Zensar Technologies,Senior Business Analyst,5,12.1,7.5,19.5,91
+Ramco Systems,Senior Business Analyst,3,12.7,8.7,18.0,90
+Dell,Senior Business Analyst,2,11.6,8.5,15.5,84
+JP Morgan Chase,Senior Business Analyst,4,12.3,5.1,23.0,84
+UnitedHealth,Senior Business Analyst,3,12.5,7.0,19.2,83
+BNP Paribas,Senior Business Analyst,6,15.8,9.5,24.0,82
+NTT DATA,Senior Business Analyst,4,10.9,6.1,19.0,80
+Flipkart,Senior Business Analyst,3,20.4,14.0,27.5,79
+Oracle,Senior Business Analyst,4,10.2,5.1,22.0,79
+Merkle Sokrati,Senior Business Analyst,1,7.0,6.2,8.4,76
+Societe Generale,Senior Business Analyst,5,15.2,7.1,22.5,74
+NatWest Group,Senior Business Analyst,3,11.1,4.3,23.2,71
+Allianz Technology,Senior Business Analyst,5,11.9,8.0,16.0,69
+Hexaware Technologies,Senior Business Analyst,4,9.7,4.0,19.0,68
+Amazon,Senior Business Analyst,3,20.1,4.5,30.0,67
+EPAM Systems,Senior Business Analyst,7,21.9,17.0,25.5,64
+Deutsche Bank,Senior Business Analyst,4,7.2,5.0,12.5,64
+BNY Mellon,Senior Business Analyst,4,8.7,5.1,15.0,63
+Legato Health Technologies,Senior Business Analyst,5,14.6,9.4,20.0,63
+Iris Software,Senior Business Analyst,7,20.5,15.5,27.0,63
+NetCracker,Senior Business Analyst,10,28.0,21.0,36.0,62
+Globant,Senior Business Analyst,5,16.7,12.7,20.8,62
+Genpact,Senior Business Analyst,3,8.0,4.1,16.4,62
+Broadridge Financial Solutions,Senior Business Analyst,3,10.8,7.2,16.0,62
+Credit Suisse,Senior Business Analyst,4,16.3,10.0,23.4,62
+Tiger Analytics,Senior Business Analyst,2,13.8,11.5,15.0,61
+Novartis Healthcare,Senior Business Analyst,3,13.0,9.5,18.0,58
+Standard Chartered Bank,Senior Business Analyst,3,15.0,4.1,30.0,56
+Wells Fargo India,Senior Business Analyst,5,15.5,8.5,23.6,55
+Shell,Senior Business Analyst,7,25.6,15.5,35.2,53
+Synechron,Senior Business Analyst,6,17.6,9.8,25.0,53
+GEP Worldwide,Senior Business Analyst,2,10.3,6.8,12.3,52
+3i Infotech,Senior Business Analyst,4,10.8,6.9,16.1,51
+ValueMomentum,Senior Business Analyst,4,12.0,8.5,18.5,50
+Mphasis,Senior Business Analyst,3,12.6,4.2,20.0,50
+Capita,Senior Business Analyst,5,12.6,7.0,17.0,49
+UST,Senior Business Analyst,5,13.4,9.0,20.0,49
+Citicorp,Senior Business Analyst,3,15.7,6.0,25.0,49
+Optum,Senior Business Analyst,4,13.3,5.5,19.8,47
+Barclays,Senior Business Analyst,3,14.2,7.1,22.7,47
+IQVIA,Senior Business Analyst,5,17.7,11.3,26.5,47
+Epsilon,Senior Business Analyst,5,14.5,10.0,18.2,46
+Etech Global Services,Senior Business Analyst,3,9.2,7.0,12.1,46
+Sapiens,Senior Business Analyst,5,18.0,13.8,22.7,44
+Concentrix Corporation,Senior Business Analyst,2,3.7,2.7,6.2,43
+IBS Software Services,Senior Business Analyst,2,6.2,4.3,8.3,42
+Hewlett-Packard Enterprise,Senior Business Analyst,3,7.9,3.6,16.0,42
+WNS,Senior Business Analyst,2,6.5,3.0,13.6,42
+eClerx,Senior Business Analyst,2,4.2,3.2,6.0,42
+Citibank,Senior Business Analyst,3,19.5,8.2,25.5,42
+Odessa,Senior Business Analyst,3,16.2,12.3,24.0,41
+Fidelity International,Senior Business Analyst,5,15.9,13.5,19.0,40
+Ameriprise Financial,Senior Business Analyst,4,9.6,6.2,16.3,40
+Tsys Card Tech Services,Senior Business Analyst,6,15.7,12.5,18.9,40
+Merilytics,Senior Business Analyst,0,7.8,6.5,9.5,40
+Barclays Global Service Centre,Senior Business Analyst,3,12.5,5.0,22.9,40
+Unisys,Senior Business Analyst,5,12.7,8.0,17.3,39
+Photon Interactive,Senior Business Analyst,4,9.9,6.3,15.0,38
+Tata Technologies,Senior Business Analyst,4,8.7,6.2,14.0,37
+Virtusa Consulting Services,Senior Business Analyst,5,15.8,11.0,22.5,36
+Xceedance,Senior Business Analyst,5,13.4,9.5,18.6,36
+Uber,Senior Business Analyst,2,13.4,10.0,19.0,36
+CitiusTech,Senior Business Analyst,4,14.4,9.5,18.0,35
+MetLife,Senior Business Analyst,0,6.0,4.0,9.3,35
+eMids Technologies,Senior Business Analyst,5,15.3,10.0,21.0,35
+Standard Chartered Global Business Services,Senior Business Analyst,7,18.4,11.0,29.9,35
+D Cube Analytics,Senior Business Analyst,2,11.7,9.2,14.0,35
+Novo Nordisk,Senior Business Analyst,6,15.7,10.3,21.0,34
+Affine Analytics,Senior Business Analyst,1,10.0,8.0,13.6,34
+Altisource,Senior Business Analyst,4,8.5,5.2,15.0,33
+Mu Sigma,Senior Business Analyst,1,8.6,6.3,13.0,32
+Meesho,Senior Business Analyst,2,19.3,16.0,23.0,32
+Gartner,Senior Business Analyst,2,18.7,12.5,24.0,32
+LearningMate Solutions,Senior Business Analyst,3,10.5,6.4,14.0,31
+R1 RCM,Senior Business Analyst,2,4.3,3.5,5.9,31
+Sopra Steria,Senior Business Analyst,3,14.6,10.0,18.5,31
+Fiserv,Senior Business Analyst,8,18.0,11.0,29.8,31
+Harman Connected Services,Senior Business Analyst,3,12.3,6.6,20.0,31
+Principal Global Services,Senior Business Analyst,4,13.3,5.8,17.5,31
+Danske IT,Senior Business Analyst,7,18.7,14.3,24.1,31
+Amdocs,Senior Business Analyst,6,17.6,11.1,24.9,31
+Allscripts,Senior Business Analyst,5,13.9,11.0,17.7,30
+Collabera Technologies,Senior Business Analyst,4,11.7,8.0,20.0,30
+Swiggy,Senior Business Analyst,2,18.4,13.8,22.0,30
+Birlasoft,Senior Business Analyst,3,9.8,6.0,19.0,29
+ValueLabs,Senior Business Analyst,6,14.9,10.0,20.0,29
+Orange Business Services,Senior Business Analyst,5,12.8,7.0,20.0,28
+Maersk,Senior Business Analyst,6,10.9,5.0,23.0,28
+Gartner India Research and Advisory Services,Senior Business Analyst,3,20.4,13.8,26.0,28
+First Source,Senior Business Analyst,2,5.1,3.4,6.6,27
+Barclays Shared Services,Senior Business Analyst,2,7.1,4.0,14.0,27
+ICICI Bank,Senior Business Analyst,5,12.3,5.3,21.0,27
+CES,Senior Business Analyst,5,7.4,5.2,9.5,27
+Mercer,Senior Business Analyst,2,5.5,2.8,17.0,27
+NatWest Markets,Senior Business Analyst,5,13.4,5.0,22.0,27
+Xoriant,Senior Business Analyst,6,17.5,11.5,21.7,27
+PwC,Senior Business Analyst,4,12.6,6.0,22.0,27
+Statestreet HCL Services,Senior Business Analyst,1,3.0,2.4,3.6,27
+First American Corporation,Senior Business Analyst,5,13.4,5.9,18.5,26
+MindGate Solutions,Senior Business Analyst,5,12.5,8.0,18.0,26
+Mindtree,Senior Business Analyst,4,16.9,12.0,22.0,25
+TEKsystems,Senior Business Analyst,5,15.6,11.7,20.5,25
+Decision Point,Senior Business Analyst,1,11.8,10.0,16.0,24
+Thomson Reuters,Senior Business Analyst,4,11.7,5.0,19.5,24
+Eurofins It Solutions,Senior Business Analyst,7,22.0,16.0,24.8,24
+Capco Technologies,Senior Business Analyst,7,18.2,15.0,20.2,24
+Hsbc Technology,Senior Business Analyst,6,18.7,13.0,25.0,24
+S&P Global,Senior Business Analyst,5,13.7,9.0,20.0,24
+General Mills,Senior Business Analyst,4,13.4,11.0,16.0,23
+Intellect Design Arena,Senior Business Analyst,6,17.2,11.7,22.5,23
+Dell EMC,Senior Business Analyst,3,10.5,8.5,13.0,23
+Ebix Software India,Senior Business Analyst,4,9.8,6.5,13.5,23
+Northern Trust Operating Services,Senior Business Analyst,3,6.2,4.9,9.5,23
+IVY Comptech,Senior Business Analyst,7,20.7,16.2,25.0,23
+Atos Syntel,Senior Business Analyst,6,13.8,7.0,22.8,23
+Provana,Senior Business Analyst,1,7.9,5.5,11.5,23
+Coforge,Senior Business Analyst,6,17.1,11.2,23.0,23
+HDFC Bank,Senior Business Analyst,4,13.2,7.1,20.0,22
+Commonwealth Bank of Australia,Senior Business Analyst,5,28.3,21.0,38.0,22
+Volante Technologies,Senior Business Analyst,9,22.3,15.0,28.0,22
+Hinduja Global Solutions,Senior Business Analyst,2,3.3,2.4,4.3,22
+Tavant Technologies,Senior Business Analyst,3,10.0,8.0,14.0,22
+Jocata Financial Advisory and Technology,Senior Business Analyst,6,14.3,9.0,23.0,22
+Persistent Systems,Senior Business Analyst,7,22.5,15.0,30.5,22
+Axis Bank,Senior Business Analyst,3,14.4,9.3,22.0,22
+Sabre,Senior Business Analyst,6,20.1,13.8,28.0,22
+MResult Services,Senior Business Analyst,4,8.2,5.5,12.0,21
+Franklin Templeton Investments,Senior Business Analyst,5,12.1,6.8,17.1,21
+Allsec Technologies,Senior Business Analyst,3,6.1,5.2,7.5,21
+MSC Technology India,Senior Business Analyst,3,6.7,4.9,8.7,21
+Sopra Banking Software,Senior Business Analyst,6,16.3,10.2,25.0,21
+Colgate Global Business Services,Senior Business Analyst,7,15.2,13.2,17.5,21
+Azentio,Senior Business Analyst,3,13.4,9.5,17.0,21
+Mastek,Senior Business Analyst,7,13.6,9.7,17.5,20
+Springer Nature,Senior Business Analyst,6,17.0,13.0,21.9,20
+Honeywell Technology Solutions,Senior Business Analyst,5,15.9,10.0,23.8,20
+Thryve Digital,Senior Business Analyst,5,10.0,7.1,14.0,20
+UBS,Senior Business Analyst,7,22.9,10.8,33.0,20
+Zomato,Senior Business Analyst,2,15.7,10.0,22.0,20
+Cybage,Senior Business Analyst,8,18.0,15.5,23.0,20
+Larsen & Toubro Limited,Senior Business Analyst,4,11.3,8.5,14.5,20
+Royal Bank of Scotland International,Senior Business Analyst,3,5.7,4.1,10.5,19
+Indegene,Senior Business Analyst,2,14.0,10.2,21.0,19
+Accion Labs,Senior Business Analyst,7,17.5,11.0,25.2,19
+Infor Global Solution,Senior Business Analyst,6,16.8,13.5,20.0,19
+Cygnet Infotech,Senior Business Analyst,4,8.6,5.5,11.0,19
+Oracle Financial Services Software,Senior Business Analyst,6,14.2,8.4,24.1,19
+ThoughtWorks,Senior Business Analyst,5,20.2,15.8,25.0,19
+Citigroup,Senior Business Analyst,3,15.6,9.2,21.1,19
+Unacademy,Senior Business Analyst,0,13.0,4.0,25.0,18
+State Street Corporation,Senior Business Analyst,2,10.7,3.5,22.0,18
+HCL Infosystems,Senior Business Analyst,3,9.0,3.4,15.0,18
+Ocwen Financial Solutions,Senior Business Analyst,4,9.9,5.9,13.3,18
+Vedantu,Senior Business Analyst,2,16.9,6.6,21.0,18
+Infinite Computer Solutions,Senior Business Analyst,4,9.3,6.0,13.0,17
+Clover Infotech,Senior Business Analyst,3,9.1,6.5,12.5,17
+BYJU'S,Senior Business Analyst,0,9.4,6.0,17.0,17
+Majesco,Senior Business Analyst,5,13.6,9.0,18.0,17
+R Systems International,Senior Business Analyst,6,14.8,9.9,20.0,17
+Accenture,Senior Data Analyst,3,9.9,6.5,14.6,213
+Capgemini,Senior Data Analyst,1,4.7,3.8,7.1,129
+TCS,Senior Data Analyst,3,6.0,2.9,11.2,118
+Unilog Content Solutions ( P),Senior Data Analyst,3,3.2,2.8,3.8,110
+Cognizant,Senior Data Analyst,2,6.2,3.0,15.2,109
+eClerx,Senior Data Analyst,1,4.3,3.0,7.2,90
+Concentrix Corporation,Senior Data Analyst,2,4.6,3.1,7.5,85
+Ernst & Young,Senior Data Analyst,3,9.5,6.0,15.3,71
+Flipkart,Senior Data Analyst,3,11.8,6.0,17.6,66
+Wipro,Senior Data Analyst,2,7.1,3.0,11.7,54
+Tech Mahindra,Senior Data Analyst,2,7.1,4.0,13.0,53
+HCL Technologies,Senior Data Analyst,2,6.2,3.0,10.0,53
+Ugam Solution,Senior Data Analyst,2,6.5,3.5,10.5,52
+Cerner,Senior Data Analyst,2,6.1,3.0,15.4,52
+Optum,Senior Data Analyst,5,16.2,11.0,21.5,51
+InnovAccer,Senior Data Analyst,2,15.2,9.3,22.0,50
+GlobalLogic,Senior Data Analyst,2,3.5,2.5,5.0,46
+Infosys,Senior Data Analyst,3,9.9,5.3,15.0,45
+Tiger Analytics,Senior Data Analyst,1,11.3,9.0,15.0,45
+UnitedHealth,Senior Data Analyst,5,17.2,8.0,26.0,44
+IBM,Senior Data Analyst,3,11.1,6.3,19.0,43
+Cyient,Senior Data Analyst,4,3.6,2.5,5.3,43
+Urjanet Energy Solutions,Senior Data Analyst,2,3.8,3.1,5.0,42
+Deloitte,Senior Data Analyst,3,10.2,6.2,14.9,39
+Epsilon,Senior Data Analyst,4,17.4,10.0,24.5,38
+Morningstar,Senior Data Analyst,2,5.0,3.8,6.3,37
+BCG,Senior Data Analyst,5,19.7,16.0,24.0,36
+Dell,Senior Data Analyst,3,11.7,9.0,18.0,33
+Walmart,Senior Data Analyst,4,29.0,16.5,40.0,32
+Course5,Senior Data Analyst,3,7.4,5.1,12.9,29
+IHS Markit,Senior Data Analyst,4,11.1,6.1,18.5,28
+Bharti Airtel,Senior Data Analyst,3,16.6,5.9,22.0,28
+L&T Infotech,Senior Data Analyst,3,12.2,7.3,19.0,28
+Wells Fargo India,Senior Data Analyst,3,13.7,7.8,23.0,28
+Axa XL,Senior Data Analyst,2,9.9,6.1,15.0,28
+Zen3 Info Solutions,Senior Data Analyst,3,4.3,3.4,5.5,27
+Honeywell Technology Solutions,Senior Data Analyst,4,14.6,6.0,22.0,26
+LiquidHub,Senior Data Analyst,2,3.5,2.5,4.8,25
+Proziod Analytics,Senior Data Analyst,3,4.9,3.6,6.3,25
+LatentView Analytics,Senior Data Analyst,2,10.8,9.2,12.5,25
+The Smart Cube,Senior Data Analyst,1,9.6,7.0,12.0,23
+Indium Software,Senior Data Analyst,3,14.4,10.0,20.0,23
+Citicorp,Senior Data Analyst,2,16.1,11.5,20.9,23
+Harman Connected Services,Senior Data Analyst,4,10.0,6.0,19.0,22
+Toluna,Senior Data Analyst,3,7.1,5.4,9.0,22
+FE fundinfo,Senior Data Analyst,2,4.8,4.0,5.4,21
+McKinsey & Company,Senior Data Analyst,3,20.7,12.9,27.2,20
+Amazon,Senior Data Analyst,2,8.6,3.9,25.5,19
+Ford Motor,Senior Data Analyst,2,15.0,11.6,18.9,19
+Subex,Senior Data Analyst,1,8.0,5.5,11.0,19
+Mindtree,Senior Data Analyst,2,8.0,6.0,12.6,19
+S&P Global,Senior Data Analyst,3,8.0,5.7,11.0,19
+EXL Service,Senior Data Analyst,2,7.6,4.0,12.0,18
+DXC Technology,Senior Data Analyst,5,14.0,6.9,20.0,18
+R1 RCM,Senior Data Analyst,3,5.4,3.9,6.9,18
+KPMG,Senior Data Analyst,1,8.0,4.2,11.8,18
+Zensar Technologies,Senior Data Analyst,4,6.3,4.0,10.6,17
+Schneider Electric,Senior Data Analyst,2,9.6,6.0,17.0,17
+WNS,Senior Data Analyst,2,6.1,4.0,8.0,17
+Genpact,Senior Data Analyst,3,6.2,4.3,11.0,17
+NTT DATA,Senior Data Analyst,2,7.2,4.0,11.5,17
+Ganit Business Solutions,Senior Data Analyst,0,7.4,5.2,10.5,17
+HSBC,Senior Data Analyst,2,11.9,7.1,16.0,17
+Synchrony,Senior Data Analyst,2,7.5,5.0,12.5,16
+Kantar,Senior Data Analyst,2,6.0,4.5,8.4,16
+Unire Business Solutions,Senior Data Analyst,0,1.9,1.4,2.5,16
+JP Morgan Chase,Senior Data Analyst,3,12.8,7.4,18.0,16
+Dynata,Senior Data Analyst,4,8.8,7.5,10.3,16
+PwC,Senior Data Analyst,3,11.1,5.8,20.0,16
+Indegene,Senior Data Analyst,2,15.6,11.4,20.5,15
+Lowe's,Senior Data Analyst,1,17.4,10.4,20.0,15
+Ameriprise Financial,Senior Data Analyst,3,14.2,10.0,18.1,15
+Barclays,Senior Data Analyst,3,13.8,9.0,19.4,15
+Continental Automotive Components,Senior Data Analyst,2,2.9,2.5,3.5,15
+Johnson & Johnson,Senior Data Analyst,4,12.0,5.8,20.0,15
+JLL,Senior Data Analyst,3,6.3,4.5,13.0,15
+Paytm,Senior Data Analyst,3,7.6,5.0,11.0,15
+Oracle,Senior Data Analyst,3,7.7,4.2,15.0,15
+HERE Technologies,Senior Data Analyst,4,5.1,4.5,6.5,14
+CAMP Systems,Senior Data Analyst,4,5.1,3.8,6.2,14
+Ericsson,Senior Data Analyst,2,8.9,5.0,13.0,14
+Novartis Healthcare,Senior Data Analyst,2,12.8,6.0,19.0,14
+E2OPEN,Senior Data Analyst,5,6.1,4.9,8.3,14
+Bank of America,Senior Data Analyst,5,19.2,11.7,26.0,14
+Nielsen,Senior Data Analyst,2,5.9,3.1,9.5,14
+VASTA BIO-INFORMATICS,Senior Data Analyst,1,3.6,3.3,4.3,14
+VeeTechnologies,Senior Data Analyst,2,3.0,2.0,4.0,14
+Nailbiter Research,Senior Data Analyst,0,4.7,4.2,5.2,14
+Hewlett-Packard Enterprise,Senior Data Analyst,3,8.8,5.0,17.7,13
+S&P Global Market Intelligence,Senior Data Analyst,5,6.9,4.9,9.5,13
+MakeMyTrip,Senior Data Analyst,4,7.5,6.0,9.0,12
+Advantmed,Senior Data Analyst,3,7.1,4.0,12.0,12
+Sutherland Global Services,Senior Data Analyst,2,6.6,5.0,8.5,12
+Citibank,Senior Data Analyst,2,17.4,16.0,19.5,12
+Mercer,Senior Data Analyst,1,4.6,3.0,6.5,12
+American Express,Senior Data Analyst,2,14.7,6.1,25.0,12
+Shadowfax Technologies,Senior Data Analyst,0,7.7,6.3,10.0,11
+Resilinc,Senior Data Analyst,4,5.8,5.0,7.0,11
+Bluemind Solutions,Senior Data Analyst,4,3.1,2.8,3.5,11
+Denave,Senior Data Analyst,2,6.7,3.5,9.8,11
+Cross-tab Marketing Services,Senior Data Analyst,0,5.0,3.5,7.0,11
+Wissend,Senior Data Analyst,0,1.9,1.4,2.2,11
+Infosys BPM,Senior Data Analyst,2,8.9,3.8,17.0,11
+Adobe,Senior Data Analyst,5,14.5,9.8,20.0,10
+BNY Mellon,Senior Data Analyst,3,10.4,4.9,13.5,10
+Shell,Senior Data Analyst,4,12.4,7.9,20.0,10
+Target,Senior Data Analyst,2,13.7,9.9,18.0,10
+Dell EMC,Senior Data Analyst,3,9.4,8.5,11.1,10
+comScore,Senior Data Analyst,5,19.7,13.5,24.0,10
+Fedby Information Services,Senior Data Analyst,3,4.6,4.0,5.5,10
+Experis IT,Senior Data Analyst,5,8.2,6.6,9.8,10
+Phoenix American Sales Focus Solutions India,Senior Data Analyst,3,5.7,5.0,7.0,10
+Collabera Technologies,Senior Data Analyst,2,8.7,7.5,10.5,10
+SG Analytics,Senior Data Analyst,3,7.0,6.0,8.3,10
+Mobikwik,Senior Data Analyst,3,13.9,11.0,17.0,10
+Ecolab Digital Center,Senior Data Analyst,6,17.6,11.2,22.3,10
+Oyo Rooms,Senior Data Analyst,4,11.4,7.0,16.0,9
+Randstad,Senior Data Analyst,3,6.9,2.5,12.0,9
+Clarivate Analytics,Senior Data Analyst,1,17.7,10.0,26.5,9
+Rapido,Senior Data Analyst,2,14.9,6.5,20.4,9
+Standard Chartered Bank,Senior Data Analyst,2,12.7,5.0,30.0,9
+Equifax,Senior Data Analyst,3,6.2,3.5,8.5,9
+Tesco,Senior Data Analyst,1,10.3,5.8,15.5,9
+QL2 Software,Senior Data Analyst,4,3.4,2.7,5.5,9
+Vodafone Idea,Senior Data Analyst,3,10.2,5.2,15.8,9
+IQVIA,Senior Data Analyst,3,12.4,8.0,15.3,9
+InSync Analytics,Senior Data Analyst,4,3.6,3.1,4.0,9
+Landis+Gyr,Senior Data Analyst,5,15.0,12.6,17.5,9
+DecisionTree Analytics & Services,Senior Data Analyst,3,12.8,9.0,17.0,9
+Yodlee,Senior Data Analyst,4,7.4,5.0,9.0,8
+Yash Technologies,Senior Data Analyst,7,5.8,4.6,7.5,8
+Teleperformance,Senior Data Analyst,2,3.0,2.0,4.4,8
+Wunderman,Senior Data Analyst,2,5.7,4.5,7.4,8
+Xiaomi,Senior Data Analyst,5,9.5,8.1,10.5,8
+Sentieo,Senior Data Analyst,2,5.9,5.0,7.0,8
+Fidelity National Information Services,Senior Data Analyst,4,9.7,6.5,14.0,8
+Thomson Reuters,Senior Data Analyst,3,10.5,8.0,15.0,8
+Maersk,Senior Data Analyst,3,7.1,5.0,9.0,8
+Home Credit Finance,Senior Data Analyst,3,7.6,4.8,10.0,8
+Standard Chartered Global Business Services,Senior Data Analyst,4,18.5,10.5,27.4,8
+Mr Cooper,Senior Data Analyst,2,13.0,11.0,15.0,8
+Hudson's bay Company,Senior Data Analyst,3,15.7,13.2,18.9,8
+S&P Capital IQ,Senior Data Analyst,3,6.4,5.0,9.2,8
+Merkle Sokrati,Senior Data Analyst,1,9.1,7.8,12.3,8
+Games24x7,Senior Data Analyst,5,17.9,11.5,23.1,8
+Iris Software,Senior Data Analyst,5,14.4,10.0,20.0,8
+Axis Bank,Senior Data Analyst,0,7.0,5.0,8.3,8
+Mphasis,Senior Data Analyst,4,10.3,9.0,11.5,8
+Whitehat jr,Senior Data Analyst,2,12.6,8.0,17.0,8
+Blinkit,Senior Data Analyst,1,16.7,13.5,23.0,8
+BUDDI.AI,Senior Data Analyst,3,4.2,4.0,5.0,8
+Cartesian Consulting,Senior Data Analyst,1,7.5,5.6,11.0,7
+Fuel Intelligence,Senior Data Analyst,2,4.5,4.0,5.0,7
+General Mills,Senior Data Analyst,4,12.2,9.0,15.5,7
+Cisco Systems,Senior Data Analyst,7,15.3,13.2,20.3,7
+TIAA Global Business Services,Senior Data Analyst,6,15.5,12.0,21.5,7
+Nailbiter,Senior Data Analyst,1,4.9,4.5,5.2,7
+Aon,Senior Data Analyst,2,7.0,3.8,12.2,7
+Aakash Institute,Senior Data Analyst,1,5.3,3.8,6.5,7
+D2L Pharma Research Solutions,Senior Data Analyst,4,4.3,3.4,5.2,7
+HARMAN,Senior Data Analyst,5,9.4,6.5,12.2,7
+Vaco Binary Semantics,Senior Data Analyst,1,5.0,3.5,6.8,7
+B3Intelligence,Senior Data Analyst,3,6.8,4.0,8.5,7
+Sapient Corporation,Senior Data Analyst,3,12.1,5.1,20.8,7
+Legato Health Technologies,Senior Data Analyst,6,14.3,11.7,21.0,7
+Fidelity National Financial,Senior Data Analyst,2,4.9,3.5,6.2,7
+Zomato,Senior Data Analyst,0,6.2,5.5,7.3,7
+Symphony Retail AI,Senior Data Analyst,3,10.5,10.0,11.0,7
+Myntra,Senior Data Analyst,5,11.9,7.5,23.0,7
+KPI Partners,Senior Data Analyst,6,13.9,11.0,16.0,7
+Reliance Retail,Senior Data Analyst,2,6.0,4.5,6.8,7
+Publicis,Senior Data Analyst,3,14.9,7.5,20.0,7
+TEKsystems,Senior Data Analyst,4,12.2,10.0,13.5,7
+Mobile Premier League,Senior Data Analyst,1,25.2,20.0,28.0,7
+Citigroup,Senior Data Analyst,2,17.0,14.0,21.0,7
+LearningMate Solutions,Senior Data Analyst,4,9.1,8.0,10.8,6
+Encore Capital Group,Senior Data Analyst,3,8.5,7.5,9.1,6
+MResult Services,Senior Data Analyst,5,8.4,7.0,9.0,6
+XL Catlin,Senior Data Analyst,3,14.9,11.8,17.4,6
+Williams Lea Tag,Senior Data Analyst,5,6.6,5.0,9.0,6
+Ninjacart,Senior Data Analyst,2,6.7,6.0,9.5,6
+Bajaj Finserv,Senior Data Analyst,3,11.4,9.4,15.0,6
+Collegedunia,Senior Data Analyst,1,4.3,3.6,5.0,6
+Arthur J. Gallagher & Co,Senior Data Analyst,3,5.5,5.0,6.6,6
+Athenahealth Technology,Senior Data Analyst,6,6.1,5.6,6.6,6
+ADP Solutions,Senior Data Analyst,3,10.0,4.5,17.5,6
+UST,Senior Data Analyst,5,10.4,6.0,12.0,6
+L&T Infotech,Senior Data Engineer,2,11.0,6.0,17.0,729
+Quantiphi Analytics Solutions,Senior Data Engineer,2,15.0,9.5,22.5,137
+IBM,Senior Data Engineer,3,16.9,10.0,25.0,112
+Maersk,Senior Data Engineer,5,21.1,13.4,31.0,110
+Optum,Senior Data Engineer,5,16.5,11.9,21.0,83
+Accenture,Senior Data Engineer,3,14.3,9.5,22.9,83
+TCS,Senior Data Engineer,5,13.3,7.9,20.9,65
+Wells Fargo India,Senior Data Engineer,7,21.9,16.9,31.5,64
+Altimetrik,Senior Data Engineer,4,15.2,9.5,21.1,56
+Coforge,Senior Data Engineer,4,15.3,12.0,18.6,53
+Cognizant,Senior Data Engineer,4,15.1,9.0,23.0,51
+Sapient Corporation,Senior Data Engineer,4,19.4,15.0,26.0,51
+Fractal Analytics,Senior Data Engineer,4,21.8,16.0,30.0,49
+Enquero,Senior Data Engineer,2,15.8,11.5,20.0,46
+Walmart,Senior Data Engineer,6,35.7,23.0,49.3,44
+Shell,Senior Data Engineer,3,23.3,11.2,36.0,42
+UnitedHealth,Senior Data Engineer,5,16.1,12.2,25.0,42
+Wipro,Senior Data Engineer,4,13.1,8.0,20.0,40
+Larsen & Toubro Limited,Senior Data Engineer,2,10.4,6.5,16.0,40
+Mindtree,Senior Data Engineer,2,6.7,5.8,10.0,36
+Capgemini,Senior Data Engineer,3,16.4,6.8,23.5,35
+Teradata,Senior Data Engineer,5,13.5,10.0,18.6,34
+Visa,Senior Data Engineer,3,27.3,20.0,32.6,31
+Ernst & Young,Senior Data Engineer,3,18.5,12.0,28.5,30
+Concentrix Corporation,Senior Data Engineer,2,5.4,4.2,6.6,28
+HCL Technologies,Senior Data Engineer,4,18.0,5.0,30.0,28
+Lowe's,Senior Data Engineer,5,18.9,16.0,25.0,26
+Indium Software,Senior Data Engineer,3,15.5,9.0,22.0,26
+Target,Senior Data Engineer,3,22.1,15.5,30.0,25
+Tech Mahindra,Senior Data Engineer,4,14.3,7.3,27.0,23
+Deloitte,Senior Data Engineer,4,16.3,10.5,22.0,23
+Amazon,Senior Data Engineer,6,32.0,18.0,45.0,19
+DXC Technology,Senior Data Engineer,5,14.7,9.6,24.2,19
+Tiger Analytics,Senior Data Engineer,5,22.1,15.0,28.0,19
+GE Healthcare,Senior Data Engineer,5,17.8,13.0,24.8,18
+Morgan Stanley,Senior Data Engineer,6,28.8,20.0,36.5,18
+EPAM Systems,Senior Data Engineer,4,23.1,17.0,27.0,18
+NIIT Technologies,Senior Data Engineer,2,15.0,14.5,15.5,17
+GE,Senior Data Engineer,4,19.3,14.0,25.2,16
+JLL,Senior Data Engineer,4,23.5,16.5,33.0,16
+Nagarro,Senior Data Engineer,3,24.1,17.0,32.0,16
+NIKE,Senior Data Engineer,5,31.0,27.0,35.0,16
+Micron Technology,Senior Data Engineer,5,19.8,12.5,29.0,16
+Nokia,Senior Data Engineer,5,17.5,13.5,25.0,14
+UST,Senior Data Engineer,4,14.5,9.3,21.0,14
+Wavicle Data Solutions,Senior Data Engineer,0,11.8,9.0,15.6,14
+KPI Partners,Senior Data Engineer,4,17.1,13.5,22.3,14
+Happiest Minds Technologies,Senior Data Engineer,5,16.3,9.5,24.5,13
+BCG,Senior Data Engineer,4,24.7,20.1,28.0,13
+Infosys,Senior Data Engineer,2,8.7,4.5,15.5,13
+JP Morgan Chase,Senior Data Engineer,5,22.3,11.9,28.0,13
+Philips,Senior Data Engineer,2,17.5,15.0,22.0,12
+Innova Solutions,Senior Data Engineer,7,27.1,16.0,40.0,12
+Legato Health Technologies,Senior Data Engineer,4,16.9,11.0,22.0,12
+DUNNHUMBY IT SERVICES INDIA,Senior Data Engineer,2,13.2,11.0,18.0,12
+Ecolab Digital Center,Senior Data Engineer,5,17.1,12.3,19.8,12
+Bosch Global Software Technologies,Senior Data Engineer,2,13.8,9.0,22.0,11
+Maersk Line,Senior Data Engineer,4,21.5,16.2,29.5,11
+Commonwealth Bank of Australia,Senior Data Engineer,7,31.7,20.8,43.1,11
+Cisco Systems,Senior Data Engineer,10,25.9,22.0,32.0,11
+Tredence,Senior Data Engineer,1,10.7,8.0,15.0,11
+Oracle,Senior Data Engineer,5,29.2,15.0,51.0,11
+Lenovo,Senior Data Engineer,4,13.5,12.0,17.0,10
+Photon Interactive,Senior Data Engineer,4,8.1,6.4,10.0,10
+Intersoft Data Labs,Senior Data Engineer,3,29.2,20.0,37.8,10
+Lumiq.ai,Senior Data Engineer,3,14.0,10.0,17.5,10
+Dell,Senior Data Engineer,2,13.2,9.2,18.0,10
+SpringML,Senior Data Engineer,2,11.1,8.5,16.5,10
+Verizon,Senior Data Engineer,4,17.6,10.0,30.2,9
+Dunnhumby,Senior Data Engineer,2,13.6,10.0,18.0,9
+Hewlett-Packard Enterprise,Senior Data Engineer,3,24.9,9.0,35.0,9
+Bajaj Finserv,Senior Data Engineer,1,14.4,9.7,19.0,9
+Ab Inbev,Senior Data Engineer,8,26.4,20.0,35.0,9
+Collabera Technologies,Senior Data Engineer,4,15.1,11.0,25.0,9
+GE Aviation,Senior Data Engineer,8,18.7,16.0,24.0,9
+News Technology Services,Senior Data Engineer,5,17.4,12.3,21.0,9
+ZS,Senior Data Engineer,2,18.6,15.0,23.0,9
+NTT DATA,Senior Data Engineer,2,19.9,11.0,28.6,9
+Koch Business Solutions,Senior Data Engineer,7,29.5,23.0,37.0,9
+PwC,Senior Data Engineer,4,17.0,11.4,24.0,9
+McKinsey & Company,Senior Data Engineer,5,26.6,19.0,33.0,8
+Indegene,Senior Data Engineer,3,15.7,10.0,18.8,8
+Johnson & Johnson,Senior Data Engineer,4,16.4,12.0,21.0,8
+Optum Global Solutions,Senior Data Engineer,7,18.5,14.5,23.5,8
+DBS Bank,Senior Data Engineer,5,20.4,14.0,30.0,8
+Bank of America,Senior Data Engineer,4,16.1,13.5,19.3,8
+American Express,Senior Data Engineer,7,28.6,22.0,40.0,8
+Nisum Technologies,Senior Data Engineer,3,20.1,18.0,24.0,8
+Mphasis,Senior Data Engineer,5,13.8,8.7,20.0,8
+Samsung,Senior Data Engineer,4,15.2,10.0,21.0,8
+MakeMyTrip,Senior Data Engineer,3,26.4,17.0,37.0,7
+Saama Technologies,Senior Data Engineer,4,16.5,13.7,21.2,7
+TO THE NEW,Senior Data Engineer,4,18.9,18.0,20.0,7
+PayPal,Senior Data Engineer,6,23.7,19.0,28.0,7
+Harman Connected Services,Senior Data Engineer,5,19.8,14.0,32.0,7
+ITC Infotech India,Senior Data Engineer,4,16.8,10.6,21.5,7
+IQVIA,Senior Data Engineer,4,17.3,13.0,21.5,7
+Luxoft,Senior Data Engineer,5,19.5,15.0,23.0,7
+Paytm,Senior Data Engineer,4,25.9,20.0,33.0,7
+Citicorp,Senior Data Engineer,4,23.1,18.8,28.0,7
+Axa XL,Senior Data Engineer,4,7.7,7.0,9.2,7
+TEKsystems,Senior Data Engineer,5,16.4,10.5,26.0,7
+HSBC,Senior Data Engineer,5,16.1,12.0,20.0,7
+AstraZeneca,Senior Data Engineer,9,14.0,11.0,19.0,6
+BlazeClan Technologies,Senior Data Engineer,4,10.0,7.3,11.7,6
+Data Semantics,Senior Data Engineer,7,15.4,11.0,17.4,6
+Birlasoft,Senior Data Engineer,4,12.0,8.8,13.5,6
+Xpo Logistics,Senior Data Engineer,6,16.3,14.0,18.0,6
+Renault Nissan Technology & Business Centre India,Senior Data Engineer,5,8.2,7.7,9.1,6
+DataWeave,Senior Data Engineer,3,13.5,11.3,16.0,6
+Eli Lilly and Company,Senior Data Engineer,7,25.4,17.4,32.0,6
+DataMetica,Senior Data Engineer,4,13.3,7.5,23.0,6
+InfoStretch,Senior Data Engineer,4,16.8,10.7,23.0,6
+GE Transportation,Senior Data Engineer,8,22.2,21.0,23.0,6
+Baker Hughes,Senior Data Engineer,8,21.4,16.0,27.1,6
+Intuit,Senior Data Engineer,8,39.0,26.0,47.0,5
+Expedia,Senior Data Engineer,6,34.8,30.0,41.3,5
+Yash Technologies,Senior Data Engineer,5,14.5,10.0,16.0,5
+IHS Markit,Senior Data Engineer,6,24.0,19.0,27.0,5
+Swiss Re,Senior Data Engineer,6,20.2,17.0,25.0,5
+Dun & Bradstreet,Senior Data Engineer,7,18.0,14.2,23.0,5
+Siemens Healthineers,Senior Data Engineer,4,20.0,14.0,24.0,5
+Apar Technologies,Senior Data Engineer,8,24.5,21.5,28.0,5
+GE Digital,Senior Data Engineer,7,16.9,15.0,19.9,5
+Riskonnect,Senior Data Engineer,4,8.5,7.0,9.8,5
+T-Systems,Senior Data Engineer,7,21.2,17.5,23.5,5
+NCR Corporation,Senior Data Engineer,4,16.0,11.3,22.6,5
+BA Continuum,Senior Data Engineer,7,19.6,17.4,21.0,5
+Softcrylic Technology Solutions,Senior Data Engineer,4,18.6,10.0,29.5,5
+Rakuten,Senior Data Engineer,5,23.2,16.6,30.9,5
+Honeywell Technology Solutions,Senior Data Engineer,2,22.5,20.1,24.0,5
+GlobalLogic,Senior Data Engineer,3,17.3,10.4,23.1,5
+Emirates Airlines,Senior Data Engineer,6,68.3,20.0,94.0,5
+ValueLabs,Senior Data Engineer,5,19.5,15.0,21.7,5
+GEP Worldwide,Senior Data Engineer,4,15.5,13.5,17.5,5
+Ameriprise Financial,Senior Data Engineer,3,11.7,10.0,15.0,5
+Gartner India Research and Advisory Services,Senior Data Engineer,3,20.0,16.5,24.5,5
+Information Evolution,Senior Data Engineer,3,3.4,2.5,4.3,5
+Alliance Data,Senior Data Engineer,4,16.9,14.5,19.0,5
+Franklin Templeton International Services,Senior Data Engineer,5,18.7,14.2,23.5,5
+Boeing,Senior Data Engineer,7,22.2,14.0,27.0,5
+Kloud 9,Senior Data Engineer,7,29.9,24.0,39.0,5
+Algonomy,Senior Data Engineer,8,15.2,13.5,16.3,5
+Tavant Technologies,Senior Data Engineer,4,13.7,10.5,16.5,5
+Cgi Group,Senior Data Engineer,5,12.0,6.5,15.4,5
+Societe Generale,Senior Data Engineer,7,21.9,12.5,34.5,5
+Mr Cooper,Senior Data Engineer,4,13.8,9.0,17.0,5
+ValueMomentum,Senior Data Engineer,4,19.4,12.0,27.0,5
+Clairvoyant India,Senior Data Engineer,5,16.1,12.0,20.0,5
+Mercedes-Benz Research & Development India,Senior Data Engineer,3,26.2,11.5,60.0,5
+Knoema IT Solutions,Senior Data Engineer,4,8.9,5.3,13.0,5
+Evalueserve,Senior Data Engineer,4,12.5,10.4,17.4,5
+Uber,Senior Data Engineer,7,66.3,34.5,93.0,5
+GGK Technologies,Senior Data Engineer,5,11.2,9.0,14.5,5
+Anju Software,Senior Data Engineer,4,16.9,6.8,20.0,5
+phData,Senior Data Engineer,4,20.0,16.0,25.0,5
+ACS Solution,Senior Data Engineer,3,15.2,13.8,16.4,5
+MassMutual,Senior Data Engineer,6,19.3,18.3,21.0,5
+ConcertAI,Senior Data Engineer,5,28.2,22.0,32.0,5
+Onepoint IT Consulting,Senior Data Engineer,4,10.3,9.6,10.8,4
+Sapient Global Markets,Senior Data Engineer,5,19.9,15.0,25.0,4
+Marlabs,Senior Data Engineer,2,14.2,6.7,20.0,4
+Red Hat,Senior Data Engineer,2,18.9,11.8,26.0,4
+EXL Service,Senior Data Engineer,3,18.7,13.0,23.6,4
+Advance Auto Parts,Senior Data Engineer,7,25.7,24.0,28.9,4
+Telstra,Senior Data Engineer,7,27.6,18.0,32.0,4
+GE Power,Senior Data Engineer,8,15.4,11.0,22.0,4
+Epsilon,Senior Data Engineer,8,23.8,16.5,26.8,4
+Cimpress,Senior Data Engineer,4,20.5,15.0,23.0,4
+Senvion,Senior Data Engineer,4,12.7,9.0,16.0,4
+USEReady,Senior Data Engineer,4,14.3,9.4,18.4,4
+Milliman,Senior Data Engineer,5,19.5,14.1,25.0,4
+Blackhawk Network,Senior Data Engineer,5,21.8,16.4,25.0,4
+Wabtec,Senior Data Engineer,9,20.0,19.0,21.0,4
+KrazyBee,Senior Data Engineer,3,10.3,8.5,15.7,4
+Roche Diagnostics,Senior Data Engineer,5,33.1,23.5,43.0,4
+Fidelity National Information Services,Senior Data Engineer,6,20.1,12.0,23.8,4
+XL Health,Senior Data Engineer,4,9.9,8.5,12.0,4
+ADP Solutions,Senior Data Engineer,4,14.3,11.6,19.0,4
+Hexaware Technologies,Senior Data Engineer,8,18.4,13.0,22.8,4
+Citibank,Senior Data Engineer,6,18.2,14.0,20.0,4
+Akamai Technologies,Senior Data Engineer,5,24.1,21.8,25.1,4
+Quest Global,Senior Data Engineer,8,20.3,17.0,24.0,4
+TCS,Machine Learning Engineer,1,5.8,4.0,9.3,193
+Quantiphi Analytics Solutions,Machine Learning Engineer,1,11.2,7.4,15.0,174
+Accenture,Machine Learning Engineer,2,9.9,5.4,15.2,61
+Wipro,Machine Learning Engineer,1,5.9,3.5,13.0,45
+Tiger Analytics,Machine Learning Engineer,0,13.6,9.0,22.0,37
+Capgemini,Machine Learning Engineer,2,6.3,4.5,12.1,29
+Infosys,Machine Learning Engineer,2,6.7,4.3,14.7,28
+Cognizant,Machine Learning Engineer,1,8.0,4.0,15.2,28
+HCL Technologies,Machine Learning Engineer,0,8.3,4.2,14.0,21
+Tech Mahindra,Machine Learning Engineer,1,7.3,3.9,16.2,20
+IBM,Machine Learning Engineer,3,9.3,4.5,13.2,18
+Deloitte,Machine Learning Engineer,2,13.7,8.3,21.0,14
+Amazon,Machine Learning Engineer,1,12.5,4.2,28.5,13
+Qualcomm,Machine Learning Engineer,0,19.4,12.0,29.8,12
+OptiSol Business Solutions,Machine Learning Engineer,0,5.6,3.5,8.5,11
+Mindtree,Machine Learning Engineer,1,5.3,3.5,7.0,10
+Virtusa Consulting Services,Machine Learning Engineer,0,5.1,4.0,9.0,9
+Ford Motor,Machine Learning Engineer,2,11.8,7.5,16.0,9
+Samsung Research,Machine Learning Engineer,1,17.4,11.0,25.0,9
+DXC Technology,Machine Learning Engineer,2,7.3,4.0,11.0,8
+UST,Machine Learning Engineer,2,6.7,5.0,9.0,8
+Reliance jio,Machine Learning Engineer,2,9.2,5.5,15.0,8
+Straive,Machine Learning Engineer,3,9.3,4.5,13.5,8
+e-Zest,Machine Learning Engineer,0,4.5,2.1,7.0,7
+Trantor,Machine Learning Engineer,1,9.4,7.0,16.5,7
+JP Morgan Chase,Machine Learning Engineer,3,16.9,13.0,22.0,7
+Freelancer.com,Machine Learning Engineer,0,5.1,2.0,8.4,7
+Jio Platforms,Machine Learning Engineer,0,10.9,6.7,16.8,7
+Monsoon CreditTech,Machine Learning Engineer,0,9.6,7.0,12.0,6
+L&T Technology Services,Machine Learning Engineer,1,5.3,4.4,7.0,6
+Sysark,Machine Learning Engineer,1,3.7,3.1,4.5,6
+Lucida Technologies,Machine Learning Engineer,1,3.6,3.3,4.3,6
+Ignitarium Technology Solutions,Machine Learning Engineer,0,5.8,5.0,7.0,6
+Oracle,Machine Learning Engineer,1,20.7,20.0,22.0,6
+Samsung,Machine Learning Engineer,0,16.8,14.0,21.5,6
+Sri Ayyan Kendra Vidyalaya International School,Machine Learning Engineer,1,6.1,2.3,10.0,5
+Reflections Info Systems,Machine Learning Engineer,1,3.6,3.0,4.5,5
+Qualitas Technologies,Machine Learning Engineer,1,4.7,2.8,7.0,5
+Allstate,Machine Learning Engineer,5,12.1,11.2,13.0,5
+Barclays,Machine Learning Engineer,3,19.4,9.0,29.1,5
+Ericsson,Machine Learning Engineer,2,11.9,6.2,18.5,5
+Confidential,Machine Learning Engineer,1,7.4,5.9,9.0,5
+Taglr Technologies,Machine Learning Engineer,0,6.3,4.5,10.0,5
+Takvaviya Analytics,Machine Learning Engineer,1,4.8,4.2,5.3,5
+AAIC Technologies,Machine Learning Engineer,0,9.1,6.0,14.8,5
+CIMCON Software,Machine Learning Engineer,2,6.6,3.0,10.0,5
+Siemens,Machine Learning Engineer,3,11.7,6.0,16.0,5
+Fractal Analytics,Machine Learning Engineer,4,19.4,15.0,25.0,5
+Metagogy Learning Systems,Machine Learning Engineer,0,3.7,3.0,4.2,5
+EEGRAB,Machine Learning Engineer,1,5.1,3.5,7.2,5
+Digitalmain,Machine Learning Engineer,1,4.4,3.0,5.8,5
+Danaher,Machine Learning Engineer,6,24.8,24.0,26.0,5
+Phenom,Machine Learning Engineer,1,12.6,9.0,16.0,5
+Orange Business Services,Machine Learning Engineer,5,16.1,15.0,18.0,4
+Calsoft,Machine Learning Engineer,1,10.9,6.0,25.0,4
+Hewlett-Packard Enterprise,Machine Learning Engineer,2,23.3,7.0,40.0,4
+Datamatics Global Services,Machine Learning Engineer,1,5.1,3.1,8.0,4
+Techolution,Machine Learning Engineer,4,10.0,7.0,14.0,4
+Intel,Machine Learning Engineer,1,14.4,10.5,16.1,4
+Accenture,Data Architect,8,24.6,15.8,33.0,55
+TCS,Data Architect,8,19.9,13.0,30.0,49
+Fiserv,Data Architect,3,11.2,8.4,18.4,47
+IBM,Data Architect,10,19.6,13.5,29.0,44
+Cognizant,Data Architect,10,19.6,15.0,25.5,42
+Wipro,Data Architect,8,20.2,13.0,27.5,29
+Globant,Data Architect,4,21.2,15.5,32.0,21
+Capgemini,Data Architect,10,22.6,16.0,32.0,19
+Tech Mahindra,Data Architect,13,17.3,11.2,25.0,12
+HCL Technologies,Data Architect,13,23.1,16.6,31.0,10
+UST,Data Architect,9,26.8,16.0,45.0,9
+Adobe,Data Architect,9,32.6,30.0,37.0,8
+Cgi Group,Data Architect,8,23.9,17.0,30.6,8
+Infosys,Data Architect,13,19.8,11.9,32.0,8
+JP Morgan Chase,Data Architect,8,35.1,27.0,45.0,8
+Genpact,Data Architect,7,26.1,15.0,37.0,7
+Ernst & Young,Data Architect,8,23.5,20.0,27.7,6
+Deloitte,Data Architect,11,27.6,21.2,32.3,6
+PepsiCo,Data Architect,10,33.6,26.1,49.0,6
+Anthology,Data Architect,11,25.5,25.0,26.3,6
+DXC Technology,Data Architect,14,19.8,15.5,24.0,5
+Atos,Data Architect,12,22.8,17.2,35.7,5
+ValueLabs,Data Architect,9,22.5,21.0,26.7,5
+Barclays,Data Architect,15,30.4,30.0,30.7,5
+Ericsson,Data Architect,8,17.5,12.8,26.5,5
+Vodafone Idea,Data Architect,10,25.8,21.3,30.0,5
+IQVIA,Data Architect,8,28.6,25.0,34.0,5
+Amdocs,Data Architect,5,12.5,9.9,16.1,5
+Mindtree,Data Architect,10,20.5,17.5,23.0,5
+Mphasis,Data Architect,13,20.9,14.0,32.0,5
+PwC,Data Architect,8,21.6,13.0,32.0,5
+Happiest Minds Technologies,Data Architect,12,27.6,26.5,29.0,4
+Shell,Data Architect,14,35.7,33.6,38.0,4
+Fidelity International,Data Architect,8,50.6,23.4,93.0,4
+Maveric Systems,Data Architect,9,19.0,19.0,19.0,4
+Webhelp,Data Architect,5,12.0,7.5,18.0,4
+Bajaj Finserv,Data Architect,6,33.1,19.0,42.5,4
+GlobalLogic,Data Architect,10,25.5,22.7,28.5,4
+L&T Infotech,Data Architect,11,24.8,20.5,33.5,4
+Ab Inbev,Data Architect,14,29.8,26.1,31.0,4
+Automatic Data Processing,Data Architect,7,36.5,14.0,102.0,4
+Brillio,Data Architect,14,28.3,25.0,38.0,4
+Whishworks It Consulting,Data Architect,13,29.8,20.0,37.0,4
+ITC Infotech India,Data Architect,12,29.0,19.8,40.0,4
+IVY Comptech,Data Architect,12,21.8,17.0,29.0,4
+Collabera Technologies,Data Architect,8,17.0,12.0,23.1,4
+Coforge,Data Architect,7,27.1,18.5,39.0,4
+Hitachi,Data Architect,21,40.0,25.0,50.0,3
+GE Power,Data Architect,7,16.7,14.9,19.0,3
+T-Systems,Data Architect,16,33.3,33.0,34.0,3
